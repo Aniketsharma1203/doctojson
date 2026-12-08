@@ -1,0 +1,683 @@
+{
+  "document_type": "recipe",
+  "test_cases": [
+    {
+      "id": "recipe-01",
+      "category": "standard",
+      "description": "Standard baking recipe with bulleted ingredients and numbered steps",
+      "input": "Classic Chocolate Chip Cookies\nServings: 12\n\nIngredients:\n- 2 1/4 cups all-purpose flour\n- 1 tsp baking soda\n- 1/2 tsp kosher salt\n- 1 cup unsalted butter, softened\n- 3/4 cup granulated sugar\n- 3/4 cup packed brown sugar\n- 2 large eggs\n- 2 tsp vanilla extract\n- 2 cups semisweet chocolate chips\n\nInstructions:\n1. Preheat oven to 375°F (190°C) and line two baking sheets with parchment paper.\n2. Whisk flour, baking soda, and salt in a medium bowl.\n3. Beat butter, granulated sugar, and brown sugar until creamy, then beat in eggs and vanilla.\n4. Gradually mix in the dry ingredients, then fold in chocolate chips.\n5. Drop rounded tablespoons onto the baking sheets and bake for 9 to 11 minutes until golden brown.",
+      "expected": {
+        "name": "Classic Chocolate Chip Cookies",
+        "ingredients": [
+          {
+            "name": "all-purpose flour",
+            "quantity": "2 1/4 cups"
+          },
+          {
+            "name": "baking soda",
+            "quantity": "1 tsp"
+          },
+          {
+            "name": "kosher salt",
+            "quantity": "1/2 tsp"
+          },
+          {
+            "name": "unsalted butter, softened",
+            "quantity": "1 cup"
+          },
+          {
+            "name": "granulated sugar",
+            "quantity": "3/4 cup"
+          },
+          {
+            "name": "packed brown sugar",
+            "quantity": "3/4 cup"
+          },
+          {
+            "name": "large eggs",
+            "quantity": "2"
+          },
+          {
+            "name": "vanilla extract",
+            "quantity": "2 tsp"
+          },
+          {
+            "name": "semisweet chocolate chips",
+            "quantity": "2 cups"
+          }
+        ],
+        "steps": [
+          "Preheat oven to 375°F (190°C) and line two baking sheets with parchment paper.",
+          "Whisk flour, baking soda, and salt in a medium bowl.",
+          "Beat butter, granulated sugar, and brown sugar until creamy, then beat in eggs and vanilla.",
+          "Gradually mix in the dry ingredients, then fold in chocolate chips.",
+          "Drop rounded tablespoons onto the baking sheets and bake for 9 to 11 minutes until golden brown."
+        ],
+        "servings": 12
+      }
+    },
+    {
+      "id": "recipe-02",
+      "category": "standard",
+      "description": "Blog-style recipe with narrative intro text that should be ignored",
+      "input": "Every rainy Sunday reminds me of sitting at the kitchen table waiting for a warm bowl of soup. Here is my go-to recipe that comes together in under 30 minutes!\n\nCreamy Tomato Basil Soup\nServes 4\n\nWhat you need:\n* 2 tbsp olive oil\n* 1 yellow onion, diced\n* 3 cloves garlic, minced\n* 28 oz crushed tomatoes\n* 2 cups vegetable broth\n* 1/2 cup heavy cream\n* 1/4 cup fresh basil leaves, chopped\n\nDirections:\nStep 1: Heat olive oil in a Dutch oven over medium heat and saute onion for 5 minutes.\nStep 2: Add garlic and cook for 1 minute until fragrant.\nStep 3: Stir in crushed tomatoes and vegetable broth, bring to a simmer, and cook for 15 minutes.\nStep 4: Blend until smooth, stir in heavy cream and basil, and serve hot.",
+      "expected": {
+        "name": "Creamy Tomato Basil Soup",
+        "ingredients": [
+          {
+            "name": "olive oil",
+            "quantity": "2 tbsp"
+          },
+          {
+            "name": "yellow onion, diced",
+            "quantity": "1"
+          },
+          {
+            "name": "garlic, minced",
+            "quantity": "3 cloves"
+          },
+          {
+            "name": "crushed tomatoes",
+            "quantity": "28 oz"
+          },
+          {
+            "name": "vegetable broth",
+            "quantity": "2 cups"
+          },
+          {
+            "name": "heavy cream",
+            "quantity": "1/2 cup"
+          },
+          {
+            "name": "fresh basil leaves, chopped",
+            "quantity": "1/4 cup"
+          }
+        ],
+        "steps": [
+          "Heat olive oil in a Dutch oven over medium heat and saute onion for 5 minutes.",
+          "Add garlic and cook for 1 minute until fragrant.",
+          "Stir in crushed tomatoes and vegetable broth, bring to a simmer, and cook for 15 minutes.",
+          "Blend until smooth, stir in heavy cream and basil, and serve hot."
+        ],
+        "servings": 4
+      }
+    },
+    {
+      "id": "recipe-03",
+      "category": "standard",
+      "description": "Dinner main with fractional measurements and baking times",
+      "input": "Garlic Butter Baked Salmon\nYield: 2 servings\n\nIngredients\n2 salmon fillets (6 oz each)\n2 tablespoons unsalted butter, melted\n2 cloves garlic, pressed\n1 tablespoon fresh lemon juice\n1/2 teaspoon dried oregano\n1/4 teaspoon black pepper\n\nMethod\n1. Preheat the oven to 400°F.\n2. Place salmon fillets in a greased baking dish.\n3. Whisk melted butter, garlic, lemon juice, oregano, and black pepper together and brush over the salmon.\n4. Bake for 12 to 15 minutes until the fish flakes easily with a fork.",
+      "expected": {
+        "name": "Garlic Butter Baked Salmon",
+        "ingredients": [
+          {
+            "name": "salmon fillets (6 oz each)",
+            "quantity": "2"
+          },
+          {
+            "name": "unsalted butter, melted",
+            "quantity": "2 tablespoons"
+          },
+          {
+            "name": "garlic, pressed",
+            "quantity": "2 cloves"
+          },
+          {
+            "name": "fresh lemon juice",
+            "quantity": "1 tablespoon"
+          },
+          {
+            "name": "dried oregano",
+            "quantity": "1/2 teaspoon"
+          },
+          {
+            "name": "black pepper",
+            "quantity": "1/4 teaspoon"
+          }
+        ],
+        "steps": [
+          "Preheat the oven to 400°F.",
+          "Place salmon fillets in a greased baking dish.",
+          "Whisk melted butter, garlic, lemon juice, oregano, and black pepper together and brush over the salmon.",
+          "Bake for 12 to 15 minutes until the fish flakes easily with a fork."
+        ],
+        "servings": 2
+      }
+    },
+    {
+      "id": "recipe-04",
+      "category": "standard",
+      "description": "Minimal single-serving breakfast recipe",
+      "input": "Simple Avocado Toast (Serves 1)\n\nIngredients:\n- 1 slice sourdough bread\n- 1/2 ripe avocado\n- 1 tsp lemon juice\n- 1/4 tsp red pepper flakes\n- 1/8 tsp flaky sea salt\n\nSteps:\n1. Toast the sourdough bread until crisp.\n2. Mash the avocado with lemon juice in a small bowl.\n3. Spread avocado on the toast and top with red pepper flakes and flaky sea salt.",
+      "expected": {
+        "name": "Simple Avocado Toast",
+        "ingredients": [
+          {
+            "name": "sourdough bread",
+            "quantity": "1 slice"
+          },
+          {
+            "name": "ripe avocado",
+            "quantity": "1/2"
+          },
+          {
+            "name": "lemon juice",
+            "quantity": "1 tsp"
+          },
+          {
+            "name": "red pepper flakes",
+            "quantity": "1/4 tsp"
+          },
+          {
+            "name": "flaky sea salt",
+            "quantity": "1/8 tsp"
+          }
+        ],
+        "steps": [
+          "Toast the sourdough bread until crisp.",
+          "Mash the avocado with lemon juice in a small bowl.",
+          "Spread avocado on the toast and top with red pepper flakes and flaky sea salt."
+        ],
+        "servings": 1
+      }
+    },
+    {
+      "id": "recipe-05",
+      "category": "standard",
+      "description": "Recipe with unnumbered paragraph-style instructions",
+      "input": "Fluffy Buttermilk Pancakes\nMakes 4 servings\n\nIngredients:\n1 1/2 cups all-purpose flour\n2 tbsp sugar\n1 tsp baking powder\n1/2 tsp baking soda\n1/2 tsp salt\n1 1/4 cups buttermilk\n1 egg\n3 tbsp melted butter\n\nInstructions:\nWhisk flour, sugar, baking powder, baking soda, and salt in a large bowl.\nIn another bowl, whisk together buttermilk, egg, and melted butter, then pour into the dry ingredients and stir gently until just combined.\nHeat a lightly oiled griddle over medium heat, pour 1/4 cup batter per pancake, and cook 2 minutes per side until golden.",
+      "expected": {
+        "name": "Fluffy Buttermilk Pancakes",
+        "ingredients": [
+          {
+            "name": "all-purpose flour",
+            "quantity": "1 1/2 cups"
+          },
+          {
+            "name": "sugar",
+            "quantity": "2 tbsp"
+          },
+          {
+            "name": "baking powder",
+            "quantity": "1 tsp"
+          },
+          {
+            "name": "baking soda",
+            "quantity": "1/2 tsp"
+          },
+          {
+            "name": "salt",
+            "quantity": "1/2 tsp"
+          },
+          {
+            "name": "buttermilk",
+            "quantity": "1 1/4 cups"
+          },
+          {
+            "name": "egg",
+            "quantity": "1"
+          },
+          {
+            "name": "melted butter",
+            "quantity": "3 tbsp"
+          }
+        ],
+        "steps": [
+          "Whisk flour, sugar, baking powder, baking soda, and salt in a large bowl.",
+          "In another bowl, whisk together buttermilk, egg, and melted butter, then pour into the dry ingredients and stir gently until just combined.",
+          "Heat a lightly oiled griddle over medium heat, pour 1/4 cup batter per pancake, and cook 2 minutes per side until golden."
+        ],
+        "servings": 4
+      }
+    },
+    {
+      "id": "recipe-06",
+      "category": "standard",
+      "description": "Roast dinner with mixed weight and count units",
+      "input": "Lemon Herb Roast Chicken\nServings: 6\n\nIngredients:\n- 4 lbs whole chicken\n- 3 tbsp olive oil\n- 1 lemon, halved\n- 4 sprigs fresh rosemary\n- 4 sprigs fresh thyme\n- 5 cloves garlic, smashed\n- 1 tsp salt\n- 1/2 tsp cracked black pepper\n\nPreparation:\n1. Preheat oven to 425°F.\n2. Pat the chicken dry, rub with olive oil, and season inside and out with salt and pepper.\n3. Stuff the cavity with the lemon halves, rosemary, thyme, and garlic.\n4. Roast for 1 hour 15 minutes until the internal temperature reaches 165°F, then rest 10 minutes before carving.",
+      "expected": {
+        "name": "Lemon Herb Roast Chicken",
+        "ingredients": [
+          {
+            "name": "whole chicken",
+            "quantity": "4 lbs"
+          },
+          {
+            "name": "olive oil",
+            "quantity": "3 tbsp"
+          },
+          {
+            "name": "lemon, halved",
+            "quantity": "1"
+          },
+          {
+            "name": "fresh rosemary",
+            "quantity": "4 sprigs"
+          },
+          {
+            "name": "fresh thyme",
+            "quantity": "4 sprigs"
+          },
+          {
+            "name": "garlic, smashed",
+            "quantity": "5 cloves"
+          },
+          {
+            "name": "salt",
+            "quantity": "1 tsp"
+          },
+          {
+            "name": "cracked black pepper",
+            "quantity": "1/2 tsp"
+          }
+        ],
+        "steps": [
+          "Preheat oven to 425°F.",
+          "Pat the chicken dry, rub with olive oil, and season inside and out with salt and pepper.",
+          "Stuff the cavity with the lemon halves, rosemary, thyme, and garlic.",
+          "Roast for 1 hour 15 minutes until the internal temperature reaches 165°F, then rest 10 minutes before carving."
+        ],
+        "servings": 6
+      }
+    },
+    {
+      "id": "recipe-07",
+      "category": "standard",
+      "description": "Stir-fry recipe with prep instructions inside ingredient lines",
+      "input": "Quick Vegetable Stir-Fry\nServes: 3\n\nIngredients:\n- 1 tbsp sesame oil\n- 2 cups broccoli florets\n- 1 red bell pepper, thinly sliced\n- 1 cup snap peas, trimmed\n- 1 tbsp fresh ginger, grated\n- 3 tbsp soy sauce\n- 1 tbsp honey\n- 1 tsp cornstarch\n\nDirections:\n1. Whisk soy sauce, honey, and cornstarch in a small bowl.\n2. Heat sesame oil in a wok over high heat.\n3. Stir-fry broccoli, bell pepper, snap peas, and ginger for 4 minutes until crisp-tender.\n4. Pour in the sauce and toss for 1 minute until thickened and glossy.",
+      "expected": {
+        "name": "Quick Vegetable Stir-Fry",
+        "ingredients": [
+          {
+            "name": "sesame oil",
+            "quantity": "1 tbsp"
+          },
+          {
+            "name": "broccoli florets",
+            "quantity": "2 cups"
+          },
+          {
+            "name": "red bell pepper, thinly sliced",
+            "quantity": "1"
+          },
+          {
+            "name": "snap peas, trimmed",
+            "quantity": "1 cup"
+          },
+          {
+            "name": "fresh ginger, grated",
+            "quantity": "1 tbsp"
+          },
+          {
+            "name": "soy sauce",
+            "quantity": "3 tbsp"
+          },
+          {
+            "name": "honey",
+            "quantity": "1 tbsp"
+          },
+          {
+            "name": "cornstarch",
+            "quantity": "1 tsp"
+          }
+        ],
+        "steps": [
+          "Whisk soy sauce, honey, and cornstarch in a small bowl.",
+          "Heat sesame oil in a wok over high heat.",
+          "Stir-fry broccoli, bell pepper, snap peas, and ginger for 4 minutes until crisp-tender.",
+          "Pour in the sauce and toss for 1 minute until thickened and glossy."
+        ],
+        "servings": 3
+      }
+    },
+    {
+      "id": "recipe-08",
+      "category": "standard",
+      "description": "No-cook dip recipe with count-based produce ingredients",
+      "input": "Classic Guacamole\nServings: 4\n\nIngredients:\n3 ripe avocados\n1/2 medium red onion, finely diced\n2 Roma tomatoes, seeded and diced\n1/4 cup fresh cilantro, chopped\n2 tbsp fresh lime juice\n1/2 tsp kosher salt\n\nSteps:\n1. Halve and pit the avocados, then scoop the flesh into a bowl and mash coarsely with a fork.\n2. Fold in the red onion, tomatoes, cilantro, lime juice, and salt.\n3. Serve immediately with tortilla chips.",
+      "expected": {
+        "name": "Classic Guacamole",
+        "ingredients": [
+          {
+            "name": "ripe avocados",
+            "quantity": "3"
+          },
+          {
+            "name": "medium red onion, finely diced",
+            "quantity": "1/2"
+          },
+          {
+            "name": "Roma tomatoes, seeded and diced",
+            "quantity": "2"
+          },
+          {
+            "name": "fresh cilantro, chopped",
+            "quantity": "1/4 cup"
+          },
+          {
+            "name": "fresh lime juice",
+            "quantity": "2 tbsp"
+          },
+          {
+            "name": "kosher salt",
+            "quantity": "1/2 tsp"
+          }
+        ],
+        "steps": [
+          "Halve and pit the avocados, then scoop the flesh into a bowl and mash coarsely with a fork.",
+          "Fold in the red onion, tomatoes, cilantro, lime juice, and salt.",
+          "Serve immediately with tortilla chips."
+        ],
+        "servings": 4
+      }
+    },
+    {
+      "id": "recipe-09",
+      "category": "standard",
+      "description": "Family-style taco recipe with protein, spices, and toppings",
+      "input": "Weeknight Beef Tacos\nServes 4\n\nIngredients:\n- 1 lb ground beef\n- 1 tbsp chili powder\n- 1 tsp ground cumin\n- 1/2 tsp garlic powder\n- 1/2 tsp salt\n- 1/2 cup water\n- 8 corn tortillas\n- 1 cup shredded cheddar cheese\n- 1 cup shredded lettuce\n\nInstructions:\n1. Brown ground beef in a skillet over medium-high heat for 6 minutes, draining excess fat.\n2. Stir in chili powder, cumin, garlic powder, salt, and water, and simmer 5 minutes until thickened.\n3. Warm the corn tortillas in a dry skillet.\n4. Fill tortillas with seasoned beef and top with cheddar cheese and lettuce.",
+      "expected": {
+        "name": "Weeknight Beef Tacos",
+        "ingredients": [
+          {
+            "name": "ground beef",
+            "quantity": "1 lb"
+          },
+          {
+            "name": "chili powder",
+            "quantity": "1 tbsp"
+          },
+          {
+            "name": "ground cumin",
+            "quantity": "1 tsp"
+          },
+          {
+            "name": "garlic powder",
+            "quantity": "1/2 tsp"
+          },
+          {
+            "name": "salt",
+            "quantity": "1/2 tsp"
+          },
+          {
+            "name": "water",
+            "quantity": "1/2 cup"
+          },
+          {
+            "name": "corn tortillas",
+            "quantity": "8"
+          },
+          {
+            "name": "shredded cheddar cheese",
+            "quantity": "1 cup"
+          },
+          {
+            "name": "shredded lettuce",
+            "quantity": "1 cup"
+          }
+        ],
+        "steps": [
+          "Brown ground beef in a skillet over medium-high heat for 6 minutes, draining excess fat.",
+          "Stir in chili powder, cumin, garlic powder, salt, and water, and simmer 5 minutes until thickened.",
+          "Warm the corn tortillas in a dry skillet.",
+          "Fill tortillas with seasoned beef and top with cheddar cheese and lettuce."
+        ],
+        "servings": 4
+      }
+    },
+    {
+      "id": "recipe-10",
+      "category": "standard",
+      "description": "Quick blender drink recipe",
+      "input": "Banana Berry Smoothie\nYield: 2 servings\n\nIngredients:\n- 1 ripe banana\n- 1 cup frozen mixed berries\n- 1/2 cup plain Greek yogurt\n- 1 cup almond milk\n- 1 tbsp honey\n\nMethod:\n1. Combine banana, frozen berries, Greek yogurt, almond milk, and honey in a blender.\n2. Blend on high for 45 seconds until completely smooth.\n3. Pour into two glasses and serve chilled.",
+      "expected": {
+        "name": "Banana Berry Smoothie",
+        "ingredients": [
+          {
+            "name": "ripe banana",
+            "quantity": "1"
+          },
+          {
+            "name": "frozen mixed berries",
+            "quantity": "1 cup"
+          },
+          {
+            "name": "plain Greek yogurt",
+            "quantity": "1/2 cup"
+          },
+          {
+            "name": "almond milk",
+            "quantity": "1 cup"
+          },
+          {
+            "name": "honey",
+            "quantity": "1 tbsp"
+          }
+        ],
+        "steps": [
+          "Combine banana, frozen berries, Greek yogurt, almond milk, and honey in a blender.",
+          "Blend on high for 45 seconds until completely smooth.",
+          "Pour into two glasses and serve chilled."
+        ],
+        "servings": 2
+      }
+    },
+    {
+      "id": "recipe-11",
+      "category": "standard",
+      "description": "Classic pantry pasta with metric and imperial weights",
+      "input": "Spaghetti Aglio e Olio\nServings: 4\n\nIngredients:\n- 400 g spaghetti\n- 1/3 cup extra-virgin olive oil\n- 6 cloves garlic, thinly sliced\n- 1/2 tsp crushed red pepper flakes\n- 1/4 cup fresh parsley, finely chopped\n- 1/2 cup grated Pecorino Romano\n\nSteps:\n1. Boil spaghetti in salted water until al dente, reserving 1/2 cup pasta water before draining.\n2. Warm olive oil over medium-low heat and gently cook sliced garlic and red pepper flakes for 3 minutes until golden.\n3. Toss drained spaghetti in the garlic oil with a splash of reserved pasta water.\n4. Remove from heat, fold in parsley and Pecorino Romano, and serve.",
+      "expected": {
+        "name": "Spaghetti Aglio e Olio",
+        "ingredients": [
+          {
+            "name": "spaghetti",
+            "quantity": "400 g"
+          },
+          {
+            "name": "extra-virgin olive oil",
+            "quantity": "1/3 cup"
+          },
+          {
+            "name": "garlic, thinly sliced",
+            "quantity": "6 cloves"
+          },
+          {
+            "name": "crushed red pepper flakes",
+            "quantity": "1/2 tsp"
+          },
+          {
+            "name": "fresh parsley, finely chopped",
+            "quantity": "1/4 cup"
+          },
+          {
+            "name": "grated Pecorino Romano",
+            "quantity": "1/2 cup"
+          }
+        ],
+        "steps": [
+          "Boil spaghetti in salted water until al dente, reserving 1/2 cup pasta water before draining.",
+          "Warm olive oil over medium-low heat and gently cook sliced garlic and red pepper flakes for 3 minutes until golden.",
+          "Toss drained spaghetti in the garlic oil with a splash of reserved pasta water.",
+          "Remove from heat, fold in parsley and Pecorino Romano, and serve."
+        ],
+        "servings": 4
+      }
+    },
+    {
+      "id": "recipe-12",
+      "category": "standard",
+      "description": "Sheet-pan vegetable side dish",
+      "input": "Roasted Brussels Sprouts with Balsamic\nServes 5\n\nIngredients:\n- 1 1/2 lbs Brussels sprouts, trimmed and halved\n- 2 tbsp olive oil\n- 3/4 tsp kosher salt\n- 1/4 tsp black pepper\n- 1 tbsp balsamic glaze\n\nInstructions:\n1. Preheat oven to 425°F.\n2. Toss Brussels sprouts with olive oil, salt, and black pepper on a large rimmed baking sheet, arranging cut-side down.\n3. Roast for 22 to 25 minutes until crispy on the edges.\n4. Drizzle with balsamic glaze before serving.",
+      "expected": {
+        "name": "Roasted Brussels Sprouts with Balsamic",
+        "ingredients": [
+          {
+            "name": "Brussels sprouts, trimmed and halved",
+            "quantity": "1 1/2 lbs"
+          },
+          {
+            "name": "olive oil",
+            "quantity": "2 tbsp"
+          },
+          {
+            "name": "kosher salt",
+            "quantity": "3/4 tsp"
+          },
+          {
+            "name": "black pepper",
+            "quantity": "1/4 tsp"
+          },
+          {
+            "name": "balsamic glaze",
+            "quantity": "1 tbsp"
+          }
+        ],
+        "steps": [
+          "Preheat oven to 425°F.",
+          "Toss Brussels sprouts with olive oil, salt, and black pepper on a large rimmed baking sheet, arranging cut-side down.",
+          "Roast for 22 to 25 minutes until crispy on the edges.",
+          "Drizzle with balsamic glaze before serving."
+        ],
+        "servings": 5
+      }
+    },
+    {
+      "id": "recipe-13",
+      "category": "tricky_missing_field",
+      "description": "Tricky case 1: Missing servings field in the source text (expects null)",
+      "input": "Grandma's Skillet Cornbread\n\nIngredients:\n- 1 cup yellow cornmeal\n- 1 cup all-purpose flour\n- 1 tbsp baking powder\n- 1/2 tsp salt\n- 1 cup whole milk\n- 1 large egg\n- 4 tbsp melted butter\n\nDirections:\n1. Preheat a 10-inch cast-iron skillet in a 400°F oven for 10 minutes.\n2. Whisk cornmeal, flour, baking powder, and salt in a bowl, then stir in milk, egg, and 3 tbsp melted butter.\n3. Pour the remaining 1 tbsp butter into the hot skillet, add batter, and bake 20 minutes until golden.",
+      "expected": {
+        "name": "Grandma's Skillet Cornbread",
+        "ingredients": [
+          {
+            "name": "yellow cornmeal",
+            "quantity": "1 cup"
+          },
+          {
+            "name": "all-purpose flour",
+            "quantity": "1 cup"
+          },
+          {
+            "name": "baking powder",
+            "quantity": "1 tbsp"
+          },
+          {
+            "name": "salt",
+            "quantity": "1/2 tsp"
+          },
+          {
+            "name": "whole milk",
+            "quantity": "1 cup"
+          },
+          {
+            "name": "large egg",
+            "quantity": "1"
+          },
+          {
+            "name": "melted butter",
+            "quantity": "4 tbsp"
+          }
+        ],
+        "steps": [
+          "Preheat a 10-inch cast-iron skillet in a 400°F oven for 10 minutes.",
+          "Whisk cornmeal, flour, baking powder, and salt in a bowl, then stir in milk, egg, and 3 tbsp melted butter.",
+          "Pour the remaining 1 tbsp butter into the hot skillet, add batter, and bake 20 minutes until golden."
+        ],
+        "servings": null
+      }
+    },
+    {
+      "id": "recipe-14",
+      "category": "tricky_confusing_quantity",
+      "description": "Tricky case 2: Non-numeric and imprecise quantities like 'a pinch', 'a splash', and 'to taste'",
+      "input": "Spiced Chai Tea Latte\nServings: 2\n\nIngredients:\n- 2 cups water\n- 2 black tea bags\n- 1 cup whole milk\n- a pinch of ground cardamom\n- a pinch of ground cloves\n- a splash of vanilla extract\n- honey, to taste\n\nInstructions:\n1. Bring water, cardamom, and cloves to a boil in a small saucepan.\n2. Remove from heat, add black tea bags, and steep for 4 minutes.\n3. Discard tea bags, stir in milk and vanilla extract, and warm gently without boiling.\n4. Sweeten with honey to taste and pour into two mugs.",
+      "expected": {
+        "name": "Spiced Chai Tea Latte",
+        "ingredients": [
+          {
+            "name": "water",
+            "quantity": "2 cups"
+          },
+          {
+            "name": "black tea bags",
+            "quantity": "2"
+          },
+          {
+            "name": "whole milk",
+            "quantity": "1 cup"
+          },
+          {
+            "name": "ground cardamom",
+            "quantity": "a pinch"
+          },
+          {
+            "name": "ground cloves",
+            "quantity": "a pinch"
+          },
+          {
+            "name": "vanilla extract",
+            "quantity": "a splash"
+          },
+          {
+            "name": "honey",
+            "quantity": "to taste"
+          }
+        ],
+        "steps": [
+          "Bring water, cardamom, and cloves to a boil in a small saucepan.",
+          "Remove from heat, add black tea bags, and steep for 4 minutes.",
+          "Discard tea bags, stir in milk and vanilla extract, and warm gently without boiling.",
+          "Sweeten with honey to taste and pour into two mugs."
+        ],
+        "servings": 2
+      }
+    },
+    {
+      "id": "recipe-15",
+      "category": "tricky_non_english_word",
+      "description": "Tricky case 3: Non-English culinary terms and accented UTF-8 characters",
+      "input": "Chilaquiles Verdes\nServings: 4\n\nIngredients:\n- 200 g totopos (thick tortilla chips)\n- 1 1/2 cups salsa verde\n- 1 jalapeño, thinly sliced\n- 1/2 cup crema mexicana\n- 1/2 cup queso fresco, crumbled\n- 1/4 cup cilantro leaves\n- 4 eggs\n\nMethod:\n1. Simmer salsa verde in a wide skillet over medium heat for 3 minutes.\n2. Gently fold in the totopos until coated and warmed through.\n3. Fry the eggs in a separate pan until whites are set.\n4. Top chilaquiles with fried eggs, crema mexicana, queso fresco, jalapeño, and cilantro.",
+      "expected": {
+        "name": "Chilaquiles Verdes",
+        "ingredients": [
+          {
+            "name": "totopos (thick tortilla chips)",
+            "quantity": "200 g"
+          },
+          {
+            "name": "salsa verde",
+            "quantity": "1 1/2 cups"
+          },
+          {
+            "name": "jalapeño, thinly sliced",
+            "quantity": "1"
+          },
+          {
+            "name": "crema mexicana",
+            "quantity": "1/2 cup"
+          },
+          {
+            "name": "queso fresco, crumbled",
+            "quantity": "1/2 cup"
+          },
+          {
+            "name": "cilantro leaves",
+            "quantity": "1/4 cup"
+          },
+          {
+            "name": "eggs",
+            "quantity": "4"
+          }
+        ],
+        "steps": [
+          "Simmer salsa verde in a wide skillet over medium heat for 3 minutes.",
+          "Gently fold in the totopos until coated and warmed through.",
+          "Fry the eggs in a separate pan until whites are set.",
+          "Top chilaquiles with fried eggs, crema mexicana, queso fresco, jalapeño, and cilantro."
+        ],
+        "servings": 4
+      }
+    }
+  ]
+}
