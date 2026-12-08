@@ -1284,10 +1284,10 @@
           },
           {
             "name": "fresh ginger",
-            "amount": 1.5,
-            "unit": "inch knob",
+            "amount": 1,
+            "unit": "knob",
             "raw": "1 ½-inch knob",
-            "notes": "minced",
+            "notes": "½-inch, minced",
             "optional": false,
             "section": null
           },
@@ -1857,10 +1857,10 @@
           },
           {
             "name": "diced tomatoes",
-            "amount": 1,
-            "unit": "can",
+            "amount": 28,
+            "unit": "oz",
             "raw": "1 large can (28 ounces)",
-            "notes": "large",
+            "notes": "1 large can",
             "optional": false,
             "section": null
           },
@@ -1901,11 +1901,11 @@
             "section": null
           },
           {
-            "name": "Freshly ground black pepper",
+            "name": "black pepper",
             "amount": null,
             "unit": null,
             "raw": "to taste",
-            "notes": null,
+            "notes": "freshly ground",
             "optional": false,
             "section": null
           },
@@ -2192,7 +2192,7 @@
               "min": 4,
               "max": 5
             },
-            "unit": "kaliyan",
+            "unit": "clove",
             "raw": "4–5 kaliyan",
             "notes": "bareek kati hui",
             "optional": false,
