@@ -14,7 +14,7 @@
           {
             "name": "all-purpose flour",
             "amount": 2.25,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "2 1/4 cups",
             "notes": null,
             "optional": false,
@@ -66,11 +66,11 @@
             "section": null
           },
           {
-            "name": "large eggs",
+            "name": "eggs",
             "amount": 2,
             "unit": null,
             "raw": "2",
-            "notes": null,
+            "notes": "large",
             "optional": false,
             "section": null
           },
@@ -86,7 +86,7 @@
           {
             "name": "semisweet chocolate chips",
             "amount": 2,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "2 cups",
             "notes": null,
             "optional": false,
@@ -134,7 +134,7 @@
           {
             "name": "garlic",
             "amount": 3,
-            "unit": "cloves",
+            "unit": "clove",
             "raw": "3 cloves",
             "notes": "minced",
             "optional": false,
@@ -152,7 +152,7 @@
           {
             "name": "vegetable broth",
             "amount": 2,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "2 cups",
             "notes": null,
             "optional": false,
@@ -208,7 +208,7 @@
           {
             "name": "unsalted butter",
             "amount": 2,
-            "unit": "tablespoons",
+            "unit": "tbsp",
             "raw": "2 tablespoons",
             "notes": "melted",
             "optional": false,
@@ -217,7 +217,7 @@
           {
             "name": "garlic",
             "amount": 2,
-            "unit": "cloves",
+            "unit": "clove",
             "raw": "2 cloves",
             "notes": "pressed",
             "optional": false,
@@ -226,7 +226,7 @@
           {
             "name": "fresh lemon juice",
             "amount": 1,
-            "unit": "tablespoon",
+            "unit": "tbsp",
             "raw": "1 tablespoon",
             "notes": null,
             "optional": false,
@@ -235,7 +235,7 @@
           {
             "name": "dried oregano",
             "amount": 0.5,
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "1/2 teaspoon",
             "notes": null,
             "optional": false,
@@ -244,7 +244,7 @@
           {
             "name": "black pepper",
             "amount": 0.25,
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "1/4 teaspoon",
             "notes": null,
             "optional": false,
@@ -337,7 +337,7 @@
           {
             "name": "all-purpose flour",
             "amount": 1.5,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "1 1/2 cups",
             "notes": null,
             "optional": false,
@@ -382,7 +382,7 @@
           {
             "name": "buttermilk",
             "amount": 1.25,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "1 1/4 cups",
             "notes": null,
             "optional": false,
@@ -398,11 +398,11 @@
             "section": null
           },
           {
-            "name": "melted butter",
+            "name": "butter",
             "amount": 3,
             "unit": "tbsp",
             "raw": "3 tbsp",
-            "notes": null,
+            "notes": "melted",
             "optional": false,
             "section": null
           }
@@ -428,7 +428,7 @@
           {
             "name": "whole chicken",
             "amount": 4,
-            "unit": "lbs",
+            "unit": "lb",
             "raw": "4 lbs",
             "notes": null,
             "optional": false,
@@ -455,7 +455,7 @@
           {
             "name": "fresh rosemary",
             "amount": 4,
-            "unit": "sprigs",
+            "unit": "sprig",
             "raw": "4 sprigs",
             "notes": null,
             "optional": false,
@@ -464,7 +464,7 @@
           {
             "name": "fresh thyme",
             "amount": 4,
-            "unit": "sprigs",
+            "unit": "sprig",
             "raw": "4 sprigs",
             "notes": null,
             "optional": false,
@@ -473,7 +473,7 @@
           {
             "name": "garlic",
             "amount": 5,
-            "unit": "cloves",
+            "unit": "clove",
             "raw": "5 cloves",
             "notes": "smashed",
             "optional": false,
@@ -529,7 +529,7 @@
           {
             "name": "broccoli florets",
             "amount": 2,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "2 cups",
             "notes": null,
             "optional": false,
@@ -619,11 +619,11 @@
             "section": null
           },
           {
-            "name": "medium red onion",
+            "name": "red onion",
             "amount": 0.5,
             "unit": null,
             "raw": "1/2",
-            "notes": "finely diced",
+            "notes": "medium, finely diced",
             "optional": false,
             "section": null
           },
@@ -746,20 +746,20 @@
             "section": null
           },
           {
-            "name": "shredded cheddar cheese",
+            "name": "cheddar cheese",
             "amount": 1,
             "unit": "cup",
             "raw": "1 cup",
-            "notes": null,
+            "notes": "shredded",
             "optional": false,
             "section": null
           },
           {
-            "name": "shredded lettuce",
+            "name": "lettuce",
             "amount": 1,
             "unit": "cup",
             "raw": "1 cup",
-            "notes": null,
+            "notes": "shredded",
             "optional": false,
             "section": null
           }
@@ -868,7 +868,7 @@
           {
             "name": "garlic",
             "amount": 6,
-            "unit": "cloves",
+            "unit": "clove",
             "raw": "6 cloves",
             "notes": "thinly sliced",
             "optional": false,
@@ -893,11 +893,11 @@
             "section": null
           },
           {
-            "name": "grated Pecorino Romano",
+            "name": "Pecorino Romano",
             "amount": 0.5,
             "unit": "cup",
             "raw": "1/2 cup",
-            "notes": null,
+            "notes": "grated",
             "optional": false,
             "section": null
           }
@@ -924,7 +924,7 @@
           {
             "name": "Brussels sprouts",
             "amount": 1.5,
-            "unit": "lbs",
+            "unit": "lb",
             "raw": "1 1/2 lbs",
             "notes": "trimmed and halved",
             "optional": false,
@@ -1032,20 +1032,20 @@
             "section": null
           },
           {
-            "name": "large egg",
+            "name": "egg",
             "amount": 1,
             "unit": null,
             "raw": "1",
-            "notes": null,
+            "notes": "large",
             "optional": false,
             "section": null
           },
           {
-            "name": "melted butter",
+            "name": "butter",
             "amount": 4,
             "unit": "tbsp",
             "raw": "4 tbsp",
-            "notes": null,
+            "notes": "melted",
             "optional": false,
             "section": null
           }
@@ -1071,7 +1071,7 @@
           {
             "name": "water",
             "amount": 2,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "2 cups",
             "notes": null,
             "optional": false,
@@ -1163,7 +1163,7 @@
           {
             "name": "salsa verde",
             "amount": 1.5,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "1 1/2 cups",
             "notes": null,
             "optional": false,
@@ -1246,7 +1246,7 @@
           {
             "name": "water or vegetable broth",
             "amount": 4,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "4 cups",
             "notes": null,
             "optional": false,
@@ -1255,18 +1255,18 @@
           {
             "name": "olive oil",
             "amount": 1,
-            "unit": "tablespoon",
+            "unit": "tbsp",
             "raw": "1 tablespoon",
             "notes": null,
             "optional": false,
             "section": null
           },
           {
-            "name": "medium yellow onions",
+            "name": "yellow onions",
             "amount": 2,
             "unit": null,
             "raw": "2",
-            "notes": "diced",
+            "notes": "medium, diced",
             "optional": false,
             "section": null
           },
@@ -1276,7 +1276,7 @@
               "min": 2,
               "max": 3
             },
-            "unit": "cloves",
+            "unit": "clove",
             "raw": "2–3 cloves",
             "notes": "minced",
             "optional": false,
@@ -1284,26 +1284,26 @@
           },
           {
             "name": "fresh ginger",
-            "amount": 1,
-            "unit": "knob",
-            "raw": "½-inch",
+            "amount": 1.5,
+            "unit": "inch knob",
+            "raw": "1 ½-inch knob",
             "notes": "minced",
             "optional": false,
             "section": null
           },
           {
-            "name": "medium tomatoes",
+            "name": "tomatoes",
             "amount": 4,
             "unit": null,
             "raw": "4",
-            "notes": "diced",
+            "notes": "medium, diced",
             "optional": false,
             "section": null
           },
           {
             "name": "cumin",
             "amount": 1,
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "1 heaping teaspoon",
             "notes": "heaping",
             "optional": false,
@@ -1312,7 +1312,7 @@
           {
             "name": "coriander",
             "amount": 1,
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "1 heaping teaspoon",
             "notes": "heaping",
             "optional": false,
@@ -1321,7 +1321,7 @@
           {
             "name": "turmeric",
             "amount": 1,
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "1 heaping teaspoon",
             "notes": "heaping",
             "optional": false,
@@ -1330,7 +1330,7 @@
           {
             "name": "cinnamon",
             "amount": 0.25,
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "¼ teaspoon",
             "notes": null,
             "optional": false,
@@ -1342,7 +1342,7 @@
               "min": 0.25,
               "max": 0.5
             },
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "¼ – ½ teaspoon",
             "notes": null,
             "optional": false,
@@ -1381,7 +1381,7 @@
           {
             "name": "all-purpose flour",
             "amount": 2.75,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "2 and ¾ cups (345g)",
             "notes": "spooned & leveled",
             "optional": false,
@@ -1399,7 +1399,7 @@
           {
             "name": "salt",
             "amount": 1,
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "1 teaspoon",
             "notes": null,
             "optional": false,
@@ -1408,7 +1408,7 @@
           {
             "name": "instant yeast",
             "amount": 2.25,
-            "unit": "teaspoons",
+            "unit": "tsp",
             "raw": "2 and ¼ teaspoons",
             "notes": null,
             "optional": false,
@@ -1435,25 +1435,25 @@
           {
             "name": "unsalted butter",
             "amount": 3,
-            "unit": "tablespoons",
+            "unit": "tbsp",
             "raw": "3 Tablespoons",
             "notes": null,
             "optional": false,
             "section": "For the Dough"
           },
           {
-            "name": "large egg",
+            "name": "egg",
             "amount": 1,
             "unit": null,
             "raw": "1",
-            "notes": null,
+            "notes": "large",
             "optional": false,
             "section": "For the Dough"
           },
           {
             "name": "unsalted butter",
             "amount": 3,
-            "unit": "tablespoons",
+            "unit": "tbsp",
             "raw": "3 Tablespoons (45g)",
             "notes": "softened",
             "optional": false,
@@ -1462,7 +1462,7 @@
           {
             "name": "ground cinnamon",
             "amount": 1,
-            "unit": "tablespoon",
+            "unit": "tbsp",
             "raw": "1 Tablespoon",
             "notes": null,
             "optional": false,
@@ -1489,7 +1489,7 @@
           {
             "name": "pure vanilla extract",
             "amount": 0.5,
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "½ teaspoon",
             "notes": null,
             "optional": false,
@@ -1501,7 +1501,7 @@
               "min": 2,
               "max": 3
             },
-            "unit": "tablespoons",
+            "unit": "tbsp",
             "raw": "2 to 3 Tablespoons (30–45ml)",
             "notes": null,
             "optional": false,
@@ -1598,7 +1598,7 @@
           {
             "name": "garlic",
             "amount": 2,
-            "unit": "cloves",
+            "unit": "clove",
             "raw": "2 cloves",
             "notes": "crushed",
             "optional": false,
@@ -1746,11 +1746,11 @@
             "section": null
           },
           {
-            "name": "large potatoes",
+            "name": "potatoes",
             "amount": 4,
             "unit": null,
             "raw": "4",
-            "notes": "boiled and cut into bite-size chunks",
+            "notes": "large, boiled and cut into bite-size chunks",
             "optional": false,
             "section": null
           },
@@ -1802,11 +1802,11 @@
             "section": null
           },
           {
-            "name": "medium yellow onion",
+            "name": "yellow onion",
             "amount": 1,
             "unit": null,
             "raw": "1",
-            "notes": "chopped",
+            "notes": "medium, chopped",
             "optional": false,
             "section": null
           },
@@ -1822,7 +1822,7 @@
           {
             "name": "garlic",
             "amount": 4,
-            "unit": "cloves",
+            "unit": "clove",
             "raw": "4 cloves",
             "notes": "minced",
             "optional": false,
@@ -1831,7 +1831,7 @@
           {
             "name": "ground cumin",
             "amount": 2,
-            "unit": "teaspoons",
+            "unit": "tsp",
             "raw": "2 teaspoons",
             "notes": null,
             "optional": false,
@@ -1840,7 +1840,7 @@
           {
             "name": "curry powder",
             "amount": 1,
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "1 teaspoon",
             "notes": null,
             "optional": false,
@@ -1849,7 +1849,7 @@
           {
             "name": "dried thyme",
             "amount": 0.5,
-            "unit": "teaspoon",
+            "unit": "tsp",
             "raw": "½ teaspoon",
             "notes": null,
             "optional": false,
@@ -1858,9 +1858,9 @@
           {
             "name": "diced tomatoes",
             "amount": 1,
-            "unit": "large can",
+            "unit": "can",
             "raw": "1 large can (28 ounces)",
-            "notes": null,
+            "notes": "large",
             "optional": false,
             "section": null
           },
@@ -1876,25 +1876,25 @@
           {
             "name": "vegetable broth",
             "amount": 4,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "4 cups",
             "notes": null,
             "optional": false,
             "section": null
           },
           {
-            "name": "chopped kale",
+            "name": "kale",
             "amount": 2,
-            "unit": "cups",
+            "unit": "cup",
             "raw": "2 cups",
-            "notes": null,
+            "notes": "chopped",
             "optional": false,
             "section": null
           },
           {
             "name": "lemon juice",
             "amount": 1,
-            "unit": "tablespoon",
+            "unit": "tbsp",
             "raw": "1 tablespoon",
             "notes": null,
             "optional": false,
@@ -1919,11 +1919,11 @@
             "section": null
           },
           {
-            "name": "fresh chopped parsley",
+            "name": "fresh parsley",
             "amount": null,
             "unit": null,
             "raw": null,
-            "notes": null,
+            "notes": "chopped",
             "optional": true,
             "section": null
           },
@@ -1988,11 +1988,11 @@
             "section": null
           },
           {
-            "name": "medium eggs",
+            "name": "eggs",
             "amount": 4,
             "unit": null,
             "raw": "4",
-            "notes": null,
+            "notes": "medium",
             "optional": false,
             "section": null
           },
@@ -2077,7 +2077,7 @@
               "min": 2,
               "max": 3
             },
-            "unit": "cloves",
+            "unit": "clove",
             "raw": "2–3 cloves",
             "notes": "thinly sliced",
             "optional": false,
@@ -2102,11 +2102,11 @@
             "section": null
           },
           {
-            "name": "grated Parmesan",
+            "name": "Parmesan",
             "amount": 0.25,
             "unit": "cup",
             "raw": "¼ cup",
-            "notes": null,
+            "notes": "grated",
             "optional": false,
             "section": null
           }
@@ -2199,20 +2199,20 @@
             "section": null
           },
           {
-            "name": "medium pyaaz",
+            "name": "pyaaz",
             "amount": 1,
             "unit": null,
             "raw": "1",
-            "notes": "bareek kata hua",
+            "notes": "medium, bareek kata hua",
             "optional": false,
             "section": null
           },
           {
-            "name": "medium tamatar",
+            "name": "tamatar",
             "amount": 1,
             "unit": null,
             "raw": "1",
-            "notes": "kata hua",
+            "notes": "medium, kata hua",
             "optional": false,
             "section": null
           },
@@ -2295,7 +2295,7 @@
               "min": 2,
               "max": 3
             },
-            "unit": "cloves",
+            "unit": "clove",
             "raw": "2–3 cloves",
             "notes": "minced",
             "optional": false,
@@ -2320,11 +2320,11 @@
             "section": "For the sauce"
           },
           {
-            "name": "grated mozzarella",
+            "name": "mozzarella",
             "amount": 0.75,
             "unit": "cup",
             "raw": "¾ cup",
-            "notes": null,
+            "notes": "grated",
             "optional": false,
             "section": "For the sauce"
           },

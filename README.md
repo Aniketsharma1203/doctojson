@@ -46,9 +46,9 @@ Every test case in `tests.json` expects a JSON object with the following top-lev
 
 | Field | Type | Rule |
 | :--- | :--- | :--- |
-| `name` | `string` | Core ingredient name with quantities, units, prep notes, and optional markers removed (e.g., `"all-purpose flour"`, `"garlic"`, `"chili flakes"`). Intrinsic product qualifiers stay in `name` (e.g., `"unsalted butter"`, `"crushed tomatoes"`, `"ground cumin"`, `"fresh cilantro"`). |
+| `name` | `string` | Core ingredient name with quantities, units, prep/size words, and optional markers removed (e.g., `"all-purpose flour"`, `"eggs"`, `"garlic"`, `"Pecorino Romano"`). Intrinsic product varieties stay in `name` (e.g., `"unsalted butter"`, `"canned crushed tomatoes"`, `"ground cumin"`, `"dried oregano"`). |
 | `amount` | `number \| { "min": number, "max": number } \| null` | Numeric quantity converted to decimal (`"1/2"` -> `0.5`, `"2 1/4"` -> `2.25`, `"½"` -> `0.5`, `"1¼"` -> `1.25`). Ranges become `{"min": ..., "max": ...}` (`"2–3"` -> `{"min": 2, "max": 3}`). Qualitative, idiomatic, or missing quantities (`"a pinch"`, `"a splash"`, `"to taste"`, `"handful"`, `"for dusting"`) become `null`. |
-| `unit` | `string \| null` | Unit of measurement as written in lowercase (e.g., `"cups"`, `"tsp"`, `"cloves"`, `"g"`, `"ml"`, `"katori"`, `"chammach"`). `null` for count-only items (`"2 large eggs"`) and qualitative/missing quantities (`"a pinch"`, `"to taste"`). |
+| `unit` | `string \| null` | Canonical lowercase short-form unit per the [Unit Mapping Table](#unit-mapping-table) (e.g., `"cup"`, `"tbsp"`, `"tsp"`, `"clove"`, `"g"`, `"ml"`), or as-written lowercase for regional/descriptive units (`"katori"`, `"chammach"`, `"inch knob"`). `null` for count-only items (`"2 large eggs"`) and qualitative/missing quantities (`"a pinch"`, `"to taste"`). |
 | `raw` | `string \| null` | Exact quantity/unit/modifier substring as it appeared in the input (e.g., `"2 1/4 cups"`, `"1 cup (240 ml)"`, `"2–3 cloves"`, `"a pinch"`, `"to taste"`). `null` if no quantity phrase appears at all. |
 | `notes` | `string \| null` | Preparation, cut, state, temperature, packaging, or measurement qualifiers (see rules below). `null` when none are present. |
 | `optional` | `boolean` | `true` if explicitly marked optional (e.g., `"(optional)"`, `"optional"`), else `false`. Strip the optional marker from `name` and `notes`. |
@@ -56,11 +56,49 @@ Every test case in `tests.json` expects a JSON object with the following top-lev
 
 ---
 
+### Unit Mapping Table
+
+Standard volume, weight, and count units normalize to canonical lowercase short forms in `unit` (while `raw` preserves the original spelling):
+
+| Input Spellings (case-insensitive) | Canonical `unit` |
+| :--- | :--- |
+| `tbsp`, `tbsp.`, `tbs`, `T`, `tablespoon`, `tablespoons` | `tbsp` |
+| `tsp`, `tsp.`, `t`, `teaspoon`, `teaspoons` | `tsp` |
+| `cup`, `cups`, `c` | `cup` |
+| `oz`, `oz.`, `ounce`, `ounces` | `oz` |
+| `lb`, `lbs`, `lb.`, `pound`, `pounds` | `lb` |
+| `g`, `gm`, `gram`, `grams` | `g` |
+| `kg`, `kilogram`, `kilograms` | `kg` |
+| `ml`, `milliliter`, `milliliters`, `millilitre`, `millilitres` | `ml` |
+| `l`, `liter`, `liters`, `litre`, `litres` | `l` |
+| `clove`, `cloves` | `clove` |
+| `slice`, `slices` | `slice` |
+| `sprig`, `sprigs` | `sprig` |
+| `can`, `cans` | `can` |
+
+#### Units That Stay as Written (and Why)
+
+| Unit(s) | Why Kept as Written |
+| :--- | :--- |
+| `katori`, `chammach`, `bade chammach`, `chota chammach`, `kaliyan` | **Regional / Hinglish kitchen units** have no fixed universal SI or US equivalent (`katori` varies from ~120–200 ml across households; `chammach` depends on `chota`/`bade` context). Mapping them to `cup`, `tsp`, or `tbsp` would invent false precision and lose cultural meaning. |
+| `inch knob` | **Descriptive physical dimension** (e.g., `"1 ½-inch knob fresh ginger"`) has no standard short form; keeping it as written preserves the exact geometry. |
+
+---
+
 ### Special Cases & Edge-Case Conventions
 
-1. **Prep Notes (`notes`)**:
-   - Post-comma or parenthetical preparation, cut, state, or size-per-piece details go into `notes` rather than `name` (e.g., `"3 cloves garlic, minced"` -> `name: "garlic"`, `notes: "minced"`; `"2 salmon fillets (6 oz each)"` -> `name: "salmon fillets"`, `notes: "6 oz each"`).
-   - Measurement qualifiers like `"heaped"`, `"about"`, or `"packed"` are preserved in `raw` and noted in `notes` when helpful (e.g., `"1 heaped tbsp tomato purée"` -> `amount: 1`, `unit: "tbsp"`, `raw: "1 heaped tbsp"`, `notes: "heaped"`).
+1. **Prep & Size Word Rule (`notes`)**:
+   - **Position-independent**: Preparation, state, and size words ALWAYS move into `notes` regardless of where they appear in the ingredient phrase (before the noun, after a comma, or in parentheses).
+     - *Prep/state words*: `chopped`, `finely chopped`, `freshly chopped`, `grated`, `freshly grated`, `minced`, `diced`, `finely diced`, `sliced`, `thinly sliced`, `melted`, `softened`, `crushed`, `crumbled`, `shredded`, `whipped`, `trimmed`, `halved`, `smashed`, `peeled`, `pressed`, `seeded`, `rinsed`, `drained`, `boiled`.
+     - *Size words*: `large`, `medium`, `small`.
+     - *Examples*:
+       - `"2 large eggs"` -> `name: "eggs"`, `notes: "large"`
+       - `"3 tbsp melted butter"` -> `name: "butter"`, `notes: "melted"`
+       - `"½ cup grated Pecorino Romano"` -> `name: "Pecorino Romano"`, `notes: "grated"`
+       - `"1/2 medium red onion, finely diced"` -> `name: "red onion"`, `notes: "medium, finely diced"`
+       - `"4 large potatoes, boiled and cut into bite-size chunks"` -> `name: "potatoes"`, `notes: "large, boiled and cut into bite-size chunks"`
+   - **What stays in `name`**: Intrinsic product varieties that identify *what* to buy (e.g., `"unsalted butter"`, `"all-purpose flour"`, `"brown sugar"`, `"ground cumin"`, `"dried oregano"`, canned `"crushed tomatoes"` / `"diced tomatoes"`, `"shredded cheddar cheese"` vs `"freshly grated"`).
+   - **Measurement qualifiers**: Words like `"heaped"`, `"about"`, or `"spooned & leveled"` are preserved in `raw` (when part of the quantity) and recorded in `notes` (e.g., `"1 heaped tbsp tomato purée"` -> `amount: 1`, `unit: "tbsp"`, `raw: "1 heaped tbsp"`, `notes: "heaped"`).
 2. **Ranges**:
    - Ingredient ranges (`"2–3 cloves garlic"`, `"¼ – ½ teaspoon cayenne"`) use `{"min": 2, "max": 3}` or `{"min": 0.25, "max": 0.5}` in `amount`.
    - Serving ranges (`"Serves 4–6"`, `"Yield: 10 to 12 rolls"`) use `{"min": 4, "max": 6}` or `{"min": 10, "max": 12}` in `servings`.
