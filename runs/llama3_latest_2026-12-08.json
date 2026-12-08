@@ -1,0 +1,2446 @@
+{
+  "model": "llama3:latest",
+  "date": "2026-12-08",
+  "total": 25,
+  "valid_json_count": 25,
+  "results": [
+    {
+      "id": "recipe-01",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Classic Chocolate Chip Cookies\",\n  \"ingredients\": [\n    {\n      \"name\": \"all-purpose flour\",\n      \"amount\": 2.25,\n      \"unit\": \"cups\",\n      \"raw\": \"2 1/4 cups\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"baking soda\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": \"1 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"kosher salt\",\n      \"amount\": 0.5,\n      \"unit\": \"tsp\",\n      \"raw\": \"1/2 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"unsalted butter\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup\",\n      \"notes\": \"softened\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"granulated sugar\",\n      \"amount\": 0.75,\n      \"unit\": \"cup\",\n      \"raw\": \"3/4 cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"packed brown sugar\",\n      \"amount\": 0.75,\n      \"unit\": \"cup\",\n      \"raw\": \"3/4 cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"large eggs\",\n      \"amount\": 2,\n      \"unit\": null,\n      \"raw\": \"2 large eggs\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"vanilla extract\",\n      \"amount\": 2,\n      \"unit\": \"tsp\",\n      \"raw\": \"2 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"semisweet chocolate chips\",\n      \"amount\": 2,\n      \"unit\": \"cups\",\n      \"raw\": \"2 cups\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Preheat oven to 375°F (190°C) and line two baking sheets with parchment paper.\",\n    \"Whisk flour, baking soda, and salt in a medium bowl.\",\n    \"Beat butter, granulated sugar, and brown sugar until creamy, then beat in eggs and vanilla.\",\n    \"Gradually mix in the dry ingredients, then fold in chocolate chips.\",\n    \"Drop rounded tablespoons onto the baking sheets and bake for 9 to 11 minutes until golden brown.\"\n  ],\n  \"servings\": 12\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Classic Chocolate Chip Cookies",
+        "ingredients": [
+          {
+            "name": "all-purpose flour",
+            "amount": 2.25,
+            "unit": "cups",
+            "raw": "2 1/4 cups",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "baking soda",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": "1 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "kosher salt",
+            "amount": 0.5,
+            "unit": "tsp",
+            "raw": "1/2 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "unsalted butter",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup",
+            "notes": "softened",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "granulated sugar",
+            "amount": 0.75,
+            "unit": "cup",
+            "raw": "3/4 cup",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "packed brown sugar",
+            "amount": 0.75,
+            "unit": "cup",
+            "raw": "3/4 cup",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "large eggs",
+            "amount": 2,
+            "unit": null,
+            "raw": "2 large eggs",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "vanilla extract",
+            "amount": 2,
+            "unit": "tsp",
+            "raw": "2 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "semisweet chocolate chips",
+            "amount": 2,
+            "unit": "cups",
+            "raw": "2 cups",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Preheat oven to 375°F (190°C) and line two baking sheets with parchment paper.",
+          "Whisk flour, baking soda, and salt in a medium bowl.",
+          "Beat butter, granulated sugar, and brown sugar until creamy, then beat in eggs and vanilla.",
+          "Gradually mix in the dry ingredients, then fold in chocolate chips.",
+          "Drop rounded tablespoons onto the baking sheets and bake for 9 to 11 minutes until golden brown."
+        ],
+        "servings": 12
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 58.953
+    },
+    {
+      "id": "recipe-02",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Creamy Tomato Basil Soup\",\n  \"ingredients\": [\n    {\n      \"name\": \"olive oil\",\n      \"amount\": 2,\n      \"unit\": \"tbsp\",\n      \"raw\": \"2 tbsp olive oil\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"yellow onion\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"1 yellow onion, diced\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"garlic\",\n      \"amount\": 3,\n      \"unit\": \"cloves\",\n      \"raw\": \"3 cloves garlic, minced\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"crushed tomatoes\",\n      \"amount\": 28,\n      \"unit\": \"oz\",\n      \"raw\": \"28 oz crushed tomatoes\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"vegetable broth\",\n      \"amount\": 2,\n      \"unit\": \"cups\",\n      \"raw\": \"2 cups vegetable broth\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"heavy cream\",\n      \"amount\": 0.5,\n      \"unit\": \"cup\",\n      \"raw\": \"1/2 cup heavy cream\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"fresh basil leaves\",\n      \"amount\": 0.25,\n      \"unit\": \"cup\",\n      \"raw\": \"1/4 cup fresh basil leaves, chopped\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Heat olive oil in a Dutch oven over medium heat and saute onion for 5 minutes.\",\n    \"Add garlic and cook for 1 minute until fragrant.\",\n    \"Stir in crushed tomatoes and vegetable broth, bring to a simmer, and cook for 15 minutes.\",\n    \"Blend until smooth, stir in heavy cream and basil, and serve hot.\"\n  ],\n  \"servings\": 4\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Creamy Tomato Basil Soup",
+        "ingredients": [
+          {
+            "name": "olive oil",
+            "amount": 2,
+            "unit": "tbsp",
+            "raw": "2 tbsp olive oil",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "yellow onion",
+            "amount": null,
+            "unit": null,
+            "raw": "1 yellow onion, diced",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "garlic",
+            "amount": 3,
+            "unit": "cloves",
+            "raw": "3 cloves garlic, minced",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "crushed tomatoes",
+            "amount": 28,
+            "unit": "oz",
+            "raw": "28 oz crushed tomatoes",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "vegetable broth",
+            "amount": 2,
+            "unit": "cups",
+            "raw": "2 cups vegetable broth",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "heavy cream",
+            "amount": 0.5,
+            "unit": "cup",
+            "raw": "1/2 cup heavy cream",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "fresh basil leaves",
+            "amount": 0.25,
+            "unit": "cup",
+            "raw": "1/4 cup fresh basil leaves, chopped",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Heat olive oil in a Dutch oven over medium heat and saute onion for 5 minutes.",
+          "Add garlic and cook for 1 minute until fragrant.",
+          "Stir in crushed tomatoes and vegetable broth, bring to a simmer, and cook for 15 minutes.",
+          "Blend until smooth, stir in heavy cream and basil, and serve hot."
+        ],
+        "servings": 4
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 30.083
+    },
+    {
+      "id": "recipe-03",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Garlic Butter Baked Salmon\",\n  \"ingredients\": [\n    {\n      \"name\": \"salmon fillets\",\n      \"amount\": 2,\n      \"unit\": \"fillets\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"unsalted butter\",\n      \"amount\": 2,\n      \"unit\": \"tbsp\",\n      \"raw\": \"2 tablespoons\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"garlic\",\n      \"amount\": 2,\n      \"unit\": \"cloves\",\n      \"raw\": \"2 cloves\",\n      \"notes\": \"pressed\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"lemon juice\",\n      \"amount\": 1,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tablespoon\",\n      \"notes\": \"fresh\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"oregano\",\n      \"amount\": 0.5,\n      \"unit\": \"tsp\",\n      \"raw\": \"1/2 teaspoon\",\n      \"notes\": \"dried\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"black pepper\",\n      \"amount\": 0.25,\n      \"unit\": \"tsp\",\n      \"raw\": \"1/4 teaspoon\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Preheat the oven to 400°F.\",\n    \"Place salmon fillets in a greased baking dish.\",\n    \"Whisk melted butter, garlic, lemon juice, oregano, and black pepper together and brush over the salmon.\",\n    \"Bake for 12 to 15 minutes until the fish flakes easily with a fork.\"\n  ],\n  \"servings\": 2\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Garlic Butter Baked Salmon",
+        "ingredients": [
+          {
+            "name": "salmon fillets",
+            "amount": 2,
+            "unit": "fillets",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "unsalted butter",
+            "amount": 2,
+            "unit": "tbsp",
+            "raw": "2 tablespoons",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "garlic",
+            "amount": 2,
+            "unit": "cloves",
+            "raw": "2 cloves",
+            "notes": "pressed",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "lemon juice",
+            "amount": 1,
+            "unit": "tbsp",
+            "raw": "1 tablespoon",
+            "notes": "fresh",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "oregano",
+            "amount": 0.5,
+            "unit": "tsp",
+            "raw": "1/2 teaspoon",
+            "notes": "dried",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "black pepper",
+            "amount": 0.25,
+            "unit": "tsp",
+            "raw": "1/4 teaspoon",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Preheat the oven to 400°F.",
+          "Place salmon fillets in a greased baking dish.",
+          "Whisk melted butter, garlic, lemon juice, oregano, and black pepper together and brush over the salmon.",
+          "Bake for 12 to 15 minutes until the fish flakes easily with a fork."
+        ],
+        "servings": 2
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 26.006
+    },
+    {
+      "id": "recipe-04",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Simple Avocado Toast\",\n  \"ingredients\": [\n    {\n      \"name\": \"sourdough bread\",\n      \"amount\": 1,\n      \"unit\": \"slice\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"avocado\",\n      \"amount\": 0.5,\n      \"unit\": \"ripe\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"lemon juice\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"red pepper flakes\",\n      \"amount\": 0.25,\n      \"unit\": \"tsp\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"flaky sea salt\",\n      \"amount\": 0.125,\n      \"unit\": \"tsp\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Toast the sourdough bread until crisp.\",\n    \"Mash the avocado with lemon juice in a small bowl.\",\n    \"Spread avocado on the toast and top with red pepper flakes and flaky sea salt.\"\n  ],\n  \"servings\": 1\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Simple Avocado Toast",
+        "ingredients": [
+          {
+            "name": "sourdough bread",
+            "amount": 1,
+            "unit": "slice",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "avocado",
+            "amount": 0.5,
+            "unit": "ripe",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "lemon juice",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "red pepper flakes",
+            "amount": 0.25,
+            "unit": "tsp",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "flaky sea salt",
+            "amount": 0.125,
+            "unit": "tsp",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Toast the sourdough bread until crisp.",
+          "Mash the avocado with lemon juice in a small bowl.",
+          "Spread avocado on the toast and top with red pepper flakes and flaky sea salt."
+        ],
+        "servings": 1
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 20.277
+    },
+    {
+      "id": "recipe-05",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Fluffy Buttermilk Pancakes\",\n  \"ingredients\": [\n    {\n      \"name\": \"all-purpose flour\",\n      \"amount\": 1.5,\n      \"unit\": \"cups\",\n      \"raw\": \"1 1/2 cups\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"sugar\",\n      \"amount\": 2,\n      \"unit\": \"tbsp\",\n      \"raw\": \"2 tbsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"baking powder\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": \"1 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"baking soda\",\n      \"amount\": 0.5,\n      \"unit\": \"tsp\",\n      \"raw\": \"1/2 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"salt\",\n      \"amount\": 0.5,\n      \"unit\": \"tsp\",\n      \"raw\": \"1/2 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"buttermilk\",\n      \"amount\": 1.25,\n      \"unit\": \"cups\",\n      \"raw\": \"1 1/4 cups\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"egg\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"melted butter\",\n      \"amount\": 3,\n      \"unit\": \"tbsp\",\n      \"raw\": \"3 tbsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Whisk flour, sugar, baking powder, baking soda, and salt in a large bowl.\",\n    \"In another bowl, whisk together buttermilk, egg, and melted butter, then pour into the dry ingredients and stir gently until just combined.\",\n    \"Heat a lightly oiled griddle over medium heat, pour 1/4 cup batter per pancake, and cook 2 minutes per side until golden.\"\n  ],\n  \"servings\": 4\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Fluffy Buttermilk Pancakes",
+        "ingredients": [
+          {
+            "name": "all-purpose flour",
+            "amount": 1.5,
+            "unit": "cups",
+            "raw": "1 1/2 cups",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "sugar",
+            "amount": 2,
+            "unit": "tbsp",
+            "raw": "2 tbsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "baking powder",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": "1 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "baking soda",
+            "amount": 0.5,
+            "unit": "tsp",
+            "raw": "1/2 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "salt",
+            "amount": 0.5,
+            "unit": "tsp",
+            "raw": "1/2 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "buttermilk",
+            "amount": 1.25,
+            "unit": "cups",
+            "raw": "1 1/4 cups",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "egg",
+            "amount": null,
+            "unit": null,
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "melted butter",
+            "amount": 3,
+            "unit": "tbsp",
+            "raw": "3 tbsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Whisk flour, sugar, baking powder, baking soda, and salt in a large bowl.",
+          "In another bowl, whisk together buttermilk, egg, and melted butter, then pour into the dry ingredients and stir gently until just combined.",
+          "Heat a lightly oiled griddle over medium heat, pour 1/4 cup batter per pancake, and cook 2 minutes per side until golden."
+        ],
+        "servings": 4
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 33.139
+    },
+    {
+      "id": "recipe-06",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Lemon Herb Roast Chicken\",\n  \"ingredients\": [\n    {\n      \"name\": \"whole chicken\",\n      \"amount\": 4,\n      \"unit\": \"lbs\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"olive oil\",\n      \"amount\": 3,\n      \"unit\": \"tbsp\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"lemon\",\n      \"amount\": 1,\n      \"unit\": null,\n      \"raw\": \"halved\",\n      \"notes\": \"halved\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"rosemary\",\n      \"amount\": 4,\n      \"unit\": \"sprigs\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"thyme\",\n      \"amount\": 4,\n      \"unit\": \"sprigs\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"garlic\",\n      \"amount\": 5,\n      \"unit\": \"cloves\",\n      \"raw\": \"smashed\",\n      \"notes\": \"smashed\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"salt\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"black pepper\",\n      \"amount\": 0.5,\n      \"unit\": \"tsp\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Preheat oven to 425°F.\",\n    \"Pat the chicken dry, rub with olive oil, and season inside and out with salt and pepper.\",\n    \"Stuff the cavity with the lemon halves, rosemary, thyme, and garlic.\",\n    \"Roast for 1 hour 15 minutes until the internal temperature reaches 165°F, then rest 10 minutes before carving.\"\n  ],\n  \"servings\": 6\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Lemon Herb Roast Chicken",
+        "ingredients": [
+          {
+            "name": "whole chicken",
+            "amount": 4,
+            "unit": "lbs",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "olive oil",
+            "amount": 3,
+            "unit": "tbsp",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "lemon",
+            "amount": 1,
+            "unit": null,
+            "raw": "halved",
+            "notes": "halved",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "rosemary",
+            "amount": 4,
+            "unit": "sprigs",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "thyme",
+            "amount": 4,
+            "unit": "sprigs",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "garlic",
+            "amount": 5,
+            "unit": "cloves",
+            "raw": "smashed",
+            "notes": "smashed",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "salt",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "black pepper",
+            "amount": 0.5,
+            "unit": "tsp",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Preheat oven to 425°F.",
+          "Pat the chicken dry, rub with olive oil, and season inside and out with salt and pepper.",
+          "Stuff the cavity with the lemon halves, rosemary, thyme, and garlic.",
+          "Roast for 1 hour 15 minutes until the internal temperature reaches 165°F, then rest 10 minutes before carving."
+        ],
+        "servings": 6
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 31.336
+    },
+    {
+      "id": "recipe-07",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Quick Vegetable Stir-Fry\",\n  \"ingredients\": [\n    {\n      \"name\": \"sesame oil\",\n      \"amount\": 1,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tbsp sesame oil\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"broccoli\",\n      \"amount\": 2,\n      \"unit\": \"cups\",\n      \"raw\": \"2 cups broccoli florets\",\n      \"notes\": \"florets\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"red bell pepper\",\n      \"amount\": 1,\n      \"unit\": null,\n      \"raw\": \"1 red bell pepper, thinly sliced\",\n      \"notes\": \"thinly sliced\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"snap peas\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup snap peas, trimmed\",\n      \"notes\": \"trimmed\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"fresh ginger\",\n      \"amount\": 1,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tbsp fresh ginger, grated\",\n      \"notes\": \"grated\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"soy sauce\",\n      \"amount\": 3,\n      \"unit\": \"tbsp\",\n      \"raw\": \"3 tbsp soy sauce\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"honey\",\n      \"amount\": 1,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tbsp honey\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"cornstarch\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": \"1 tsp cornstarch\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Whisk soy sauce, honey, and cornstarch in a small bowl.\",\n    \"Heat sesame oil in a wok over high heat.\",\n    \"Stir-fry broccoli, bell pepper, snap peas, and ginger for 4 minutes until crisp-tender.\",\n    \"Pour in the sauce and toss for 1 minute until thickened and glossy.\"\n  ],\n  \"servings\": 3\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Quick Vegetable Stir-Fry",
+        "ingredients": [
+          {
+            "name": "sesame oil",
+            "amount": 1,
+            "unit": "tbsp",
+            "raw": "1 tbsp sesame oil",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "broccoli",
+            "amount": 2,
+            "unit": "cups",
+            "raw": "2 cups broccoli florets",
+            "notes": "florets",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "red bell pepper",
+            "amount": 1,
+            "unit": null,
+            "raw": "1 red bell pepper, thinly sliced",
+            "notes": "thinly sliced",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "snap peas",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup snap peas, trimmed",
+            "notes": "trimmed",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "fresh ginger",
+            "amount": 1,
+            "unit": "tbsp",
+            "raw": "1 tbsp fresh ginger, grated",
+            "notes": "grated",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "soy sauce",
+            "amount": 3,
+            "unit": "tbsp",
+            "raw": "3 tbsp soy sauce",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "honey",
+            "amount": 1,
+            "unit": "tbsp",
+            "raw": "1 tbsp honey",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "cornstarch",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": "1 tsp cornstarch",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Whisk soy sauce, honey, and cornstarch in a small bowl.",
+          "Heat sesame oil in a wok over high heat.",
+          "Stir-fry broccoli, bell pepper, snap peas, and ginger for 4 minutes until crisp-tender.",
+          "Pour in the sauce and toss for 1 minute until thickened and glossy."
+        ],
+        "servings": 3
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 33.068
+    },
+    {
+      "id": "recipe-08",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Classic Guacamole\",\n  \"ingredients\": [\n    {\n      \"name\": \"avocados\",\n      \"amount\": 3,\n      \"unit\": null,\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"red onion\",\n      \"amount\": {\"min\": 0.5, \"max\": 0.5},\n      \"unit\": \"medium\",\n      \"raw\": \"1/2 medium\",\n      \"notes\": \"finely diced\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"Roma tomatoes\",\n      \"amount\": 2,\n      \"unit\": null,\n      \"raw\": null,\n      \"notes\": \"seeded and diced\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"cilantro\",\n      \"amount\": {\"min\": 0.25, \"max\": 0.25},\n      \"unit\": \"cup\",\n      \"raw\": \"1/4 cup\",\n      \"notes\": \"fresh, chopped\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"lime juice\",\n      \"amount\": 2,\n      \"unit\": \"tbsp\",\n      \"raw\": \"2 tbsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"kosher salt\",\n      \"amount\": {\"min\": 0.5, \"max\": 0.5},\n      \"unit\": \"tsp\",\n      \"raw\": \"1/2 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"1. Halve and pit the avocados, then scoop the flesh into a bowl and mash coarsely with a fork.\",\n    \"2. Fold in the red onion, tomatoes, cilantro, lime juice, and salt.\",\n    \"3. Serve immediately with tortilla chips.\"\n  ],\n  \"servings\": 4\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Classic Guacamole",
+        "ingredients": [
+          {
+            "name": "avocados",
+            "amount": 3,
+            "unit": null,
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "red onion",
+            "amount": {
+              "min": 0.5,
+              "max": 0.5
+            },
+            "unit": "medium",
+            "raw": "1/2 medium",
+            "notes": "finely diced",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "Roma tomatoes",
+            "amount": 2,
+            "unit": null,
+            "raw": null,
+            "notes": "seeded and diced",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "cilantro",
+            "amount": {
+              "min": 0.25,
+              "max": 0.25
+            },
+            "unit": "cup",
+            "raw": "1/4 cup",
+            "notes": "fresh, chopped",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "lime juice",
+            "amount": 2,
+            "unit": "tbsp",
+            "raw": "2 tbsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "kosher salt",
+            "amount": {
+              "min": 0.5,
+              "max": 0.5
+            },
+            "unit": "tsp",
+            "raw": "1/2 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "1. Halve and pit the avocados, then scoop the flesh into a bowl and mash coarsely with a fork.",
+          "2. Fold in the red onion, tomatoes, cilantro, lime juice, and salt.",
+          "3. Serve immediately with tortilla chips."
+        ],
+        "servings": 4
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 26.737
+    },
+    {
+      "id": "recipe-09",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Weeknight Beef Tacos\",\n  \"ingredients\": [\n    {\n      \"name\": \"ground beef\",\n      \"amount\": 1,\n      \"unit\": \"lb\",\n      \"raw\": \"1 lb\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"chili powder\",\n      \"amount\": 1,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tbsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"ground cumin\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": \"1 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"garlic powder\",\n      \"amount\": 0.5,\n      \"unit\": \"tsp\",\n      \"raw\": \"1/2 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"salt\",\n      \"amount\": 0.5,\n      \"unit\": \"tsp\",\n      \"raw\": \"1/2 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"water\",\n      \"amount\": 0.5,\n      \"unit\": \"cup\",\n      \"raw\": \"1/2 cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"corn tortillas\",\n      \"amount\": 8,\n      \"unit\": null,\n      \"raw\": \"8\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"cheddar cheese\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"shredded lettuce\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Brown ground beef in a skillet over medium-high heat for 6 minutes, draining excess fat.\",\n    \"Stir in chili powder, cumin, garlic powder, salt, and water, and simmer 5 minutes until thickened.\",\n    \"Warm the corn tortillas in a dry skillet.\",\n    \"Fill tortillas with seasoned beef and top with cheddar cheese and lettuce.\"\n  ],\n  \"servings\": 4\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Weeknight Beef Tacos",
+        "ingredients": [
+          {
+            "name": "ground beef",
+            "amount": 1,
+            "unit": "lb",
+            "raw": "1 lb",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "chili powder",
+            "amount": 1,
+            "unit": "tbsp",
+            "raw": "1 tbsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "ground cumin",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": "1 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "garlic powder",
+            "amount": 0.5,
+            "unit": "tsp",
+            "raw": "1/2 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "salt",
+            "amount": 0.5,
+            "unit": "tsp",
+            "raw": "1/2 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "water",
+            "amount": 0.5,
+            "unit": "cup",
+            "raw": "1/2 cup",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "corn tortillas",
+            "amount": 8,
+            "unit": null,
+            "raw": "8",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "cheddar cheese",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "shredded lettuce",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Brown ground beef in a skillet over medium-high heat for 6 minutes, draining excess fat.",
+          "Stir in chili powder, cumin, garlic powder, salt, and water, and simmer 5 minutes until thickened.",
+          "Warm the corn tortillas in a dry skillet.",
+          "Fill tortillas with seasoned beef and top with cheddar cheese and lettuce."
+        ],
+        "servings": 4
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 34.919
+    },
+    {
+      "id": "recipe-10",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Banana Berry Smoothie\",\n  \"ingredients\": [\n    {\n      \"name\": \"banana\",\n      \"amount\": 1,\n      \"unit\": null,\n      \"raw\": \"1 ripe banana\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"frozen mixed berries\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup frozen mixed berries\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"plain Greek yogurt\",\n      \"amount\": 0.5,\n      \"unit\": \"cup\",\n      \"raw\": \"1/2 cup plain Greek yogurt\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"almond milk\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup almond milk\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"honey\",\n      \"amount\": 1,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tbsp honey\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Combine banana, frozen berries, Greek yogurt, almond milk, and honey in a blender.\",\n    \"Blend on high for 45 seconds until completely smooth.\",\n    \"Pour into two glasses and serve chilled.\"\n  ],\n  \"servings\": 2\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Banana Berry Smoothie",
+        "ingredients": [
+          {
+            "name": "banana",
+            "amount": 1,
+            "unit": null,
+            "raw": "1 ripe banana",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "frozen mixed berries",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup frozen mixed berries",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "plain Greek yogurt",
+            "amount": 0.5,
+            "unit": "cup",
+            "raw": "1/2 cup plain Greek yogurt",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "almond milk",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup almond milk",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "honey",
+            "amount": 1,
+            "unit": "tbsp",
+            "raw": "1 tbsp honey",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Combine banana, frozen berries, Greek yogurt, almond milk, and honey in a blender.",
+          "Blend on high for 45 seconds until completely smooth.",
+          "Pour into two glasses and serve chilled."
+        ],
+        "servings": 2
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 20.889
+    },
+    {
+      "id": "recipe-11",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Spaghetti Aglio e Olio\",\n  \"ingredients\": [\n    {\n      \"name\": \"spaghetti\",\n      \"amount\": 400,\n      \"unit\": \"g\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"extra-virgin olive oil\",\n      \"amount\": 1.3333333333333333,\n      \"unit\": \"cup\",\n      \"raw\": \"1/3 cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"garlic\",\n      \"amount\": 6,\n      \"unit\": \"cloves\",\n      \"raw\": null,\n      \"notes\": \"thinly sliced\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"crushed red pepper flakes\",\n      \"amount\": 0.5,\n      \"unit\": \"tsp\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"fresh parsley\",\n      \"amount\": 0.25,\n      \"unit\": \"cup\",\n      \"raw\": null,\n      \"notes\": \"finely chopped\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"Pecorino Romano\",\n      \"amount\": 0.5,\n      \"unit\": \"cup\",\n      \"raw\": null,\n      \"notes\": \"grated\",\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Boil spaghetti in salted water until al dente, reserving 1/2 cup pasta water before draining.\",\n    \"Warm olive oil over medium-low heat and gently cook sliced garlic and red pepper flakes for 3 minutes until golden.\",\n    \"Toss drained spaghetti in the garlic oil with a splash of reserved pasta water.\",\n    \"Remove from heat, fold in parsley and Pecorino Romano, and serve.\"\n  ],\n  \"servings\": 4\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Spaghetti Aglio e Olio",
+        "ingredients": [
+          {
+            "name": "spaghetti",
+            "amount": 400,
+            "unit": "g",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "extra-virgin olive oil",
+            "amount": 1.3333333333333333,
+            "unit": "cup",
+            "raw": "1/3 cup",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "garlic",
+            "amount": 6,
+            "unit": "cloves",
+            "raw": null,
+            "notes": "thinly sliced",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "crushed red pepper flakes",
+            "amount": 0.5,
+            "unit": "tsp",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "fresh parsley",
+            "amount": 0.25,
+            "unit": "cup",
+            "raw": null,
+            "notes": "finely chopped",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "Pecorino Romano",
+            "amount": 0.5,
+            "unit": "cup",
+            "raw": null,
+            "notes": "grated",
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Boil spaghetti in salted water until al dente, reserving 1/2 cup pasta water before draining.",
+          "Warm olive oil over medium-low heat and gently cook sliced garlic and red pepper flakes for 3 minutes until golden.",
+          "Toss drained spaghetti in the garlic oil with a splash of reserved pasta water.",
+          "Remove from heat, fold in parsley and Pecorino Romano, and serve."
+        ],
+        "servings": 4
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 27.515
+    },
+    {
+      "id": "recipe-12",
+      "category": "standard",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Roasted Brussels Sprouts with Balsamic\",\n  \"ingredients\": [\n    {\n      \"name\": \"brussels sprouts\",\n      \"amount\": 1.5,\n      \"unit\": \"lbs\",\n      \"raw\": \"1 1/2 lbs\",\n      \"notes\": \"trimmed and halved\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"olive oil\",\n      \"amount\": 2,\n      \"unit\": \"tbsp\",\n      \"raw\": \"2 tbsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"kosher salt\",\n      \"amount\": 0.75,\n      \"unit\": \"tsp\",\n      \"raw\": \"3/4 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"black pepper\",\n      \"amount\": 0.25,\n      \"unit\": \"tsp\",\n      \"raw\": \"1/4 tsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"balsamic glaze\",\n      \"amount\": 1,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tbsp\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Preheat oven to 425°F.\",\n    \"Toss Brussels sprouts with olive oil, salt, and black pepper on a large rimmed baking sheet, arranging cut-side down.\",\n    \"Roast for 22 to 25 minutes until crispy on the edges.\",\n    \"Drizzle with balsamic glaze before serving.\"\n  ],\n  \"servings\": 5\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Roasted Brussels Sprouts with Balsamic",
+        "ingredients": [
+          {
+            "name": "brussels sprouts",
+            "amount": 1.5,
+            "unit": "lbs",
+            "raw": "1 1/2 lbs",
+            "notes": "trimmed and halved",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "olive oil",
+            "amount": 2,
+            "unit": "tbsp",
+            "raw": "2 tbsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "kosher salt",
+            "amount": 0.75,
+            "unit": "tsp",
+            "raw": "3/4 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "black pepper",
+            "amount": 0.25,
+            "unit": "tsp",
+            "raw": "1/4 tsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "balsamic glaze",
+            "amount": 1,
+            "unit": "tbsp",
+            "raw": "1 tbsp",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Preheat oven to 425°F.",
+          "Toss Brussels sprouts with olive oil, salt, and black pepper on a large rimmed baking sheet, arranging cut-side down.",
+          "Roast for 22 to 25 minutes until crispy on the edges.",
+          "Drizzle with balsamic glaze before serving."
+        ],
+        "servings": 5
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 23.386
+    },
+    {
+      "id": "recipe-13",
+      "category": "tricky_missing_field",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Grandma's Skillet Cornbread\",\n  \"ingredients\": [\n    {\n      \"name\": \"yellow cornmeal\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup yellow cornmeal\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"all-purpose flour\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup all-purpose flour\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"baking powder\",\n      \"amount\": 0.25,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tbsp baking powder\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"salt\",\n      \"amount\": 0.5,\n      \"unit\": \"tsp\",\n      \"raw\": \"1/2 tsp salt\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"whole milk\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup whole milk\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"large egg\",\n      \"amount\": 1,\n      \"unit\": null,\n      \"raw\": \"1 large egg\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"melted butter\",\n      \"amount\": 4,\n      \"unit\": \"tbsp\",\n      \"raw\": \"4 tbsp melted butter\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Preheat a 10-inch cast-iron skillet in a 400°F oven for 10 minutes.\",\n    \"Whisk cornmeal, flour, baking powder, and salt in a bowl, then stir in milk, egg, and 3 tbsp melted butter.\",\n    \"Pour the remaining 1 tbsp butter into the hot skillet, add batter, and bake 20 minutes until golden.\"\n  ],\n  \"servings\": null\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Grandma's Skillet Cornbread",
+        "ingredients": [
+          {
+            "name": "yellow cornmeal",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup yellow cornmeal",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "all-purpose flour",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup all-purpose flour",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "baking powder",
+            "amount": 0.25,
+            "unit": "tbsp",
+            "raw": "1 tbsp baking powder",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "salt",
+            "amount": 0.5,
+            "unit": "tsp",
+            "raw": "1/2 tsp salt",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "whole milk",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup whole milk",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "large egg",
+            "amount": 1,
+            "unit": null,
+            "raw": "1 large egg",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "melted butter",
+            "amount": 4,
+            "unit": "tbsp",
+            "raw": "4 tbsp melted butter",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Preheat a 10-inch cast-iron skillet in a 400°F oven for 10 minutes.",
+          "Whisk cornmeal, flour, baking powder, and salt in a bowl, then stir in milk, egg, and 3 tbsp melted butter.",
+          "Pour the remaining 1 tbsp butter into the hot skillet, add batter, and bake 20 minutes until golden."
+        ],
+        "servings": null
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 29.872
+    },
+    {
+      "id": "recipe-14",
+      "category": "tricky_confusing_quantity",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Spiced Chai Tea Latte\",\n  \"ingredients\": [\n    {\n      \"name\": \"water\",\n      \"amount\": 2,\n      \"unit\": \"cups\",\n      \"raw\": \"2 cups water\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"black tea bags\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"whole milk\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup whole milk\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"ground cardamom\",\n      \"amount\": {\"min\": 0, \"max\": 0},\n      \"unit\": \"pinch\",\n      \"raw\": \"a pinch of ground cardamom\",\n      \"notes\": null,\n      \"optional\": true,\n      \"section\": null\n    },\n    {\n      \"name\": \"ground cloves\",\n      \"amount\": {\"min\": 0, \"max\": 0},\n      \"unit\": \"pinch\",\n      \"raw\": \"a pinch of ground cloves\",\n      \"notes\": null,\n      \"optional\": true,\n      \"section\": null\n    },\n    {\n      \"name\": \"vanilla extract\",\n      \"amount\": {\"min\": 0, \"max\": 0},\n      \"unit\": \"splash\",\n      \"raw\": \"a splash of vanilla extract\",\n      \"notes\": null,\n      \"optional\": true,\n      \"section\": null\n    },\n    {\n      \"name\": \"honey\",\n      \"amount\": {\"min\": 0, \"max\": 0},\n      \"unit\": \"to taste\",\n      \"raw\": \"honey, to taste\",\n      \"notes\": null,\n      \"optional\": true,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Bring water, cardamom, and cloves to a boil in a small saucepan.\",\n    \"Remove from heat, add black tea bags, and steep for 4 minutes.\",\n    \"Discard tea bags, stir in milk and vanilla extract, and warm gently without boiling.\",\n    \"Sweeten with honey to taste and pour into two mugs.\"\n  ],\n  \"servings\": 2\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Spiced Chai Tea Latte",
+        "ingredients": [
+          {
+            "name": "water",
+            "amount": 2,
+            "unit": "cups",
+            "raw": "2 cups water",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "black tea bags",
+            "amount": null,
+            "unit": null,
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "whole milk",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup whole milk",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "ground cardamom",
+            "amount": {
+              "min": 0,
+              "max": 0
+            },
+            "unit": "pinch",
+            "raw": "a pinch of ground cardamom",
+            "notes": null,
+            "optional": true,
+            "section": null
+          },
+          {
+            "name": "ground cloves",
+            "amount": {
+              "min": 0,
+              "max": 0
+            },
+            "unit": "pinch",
+            "raw": "a pinch of ground cloves",
+            "notes": null,
+            "optional": true,
+            "section": null
+          },
+          {
+            "name": "vanilla extract",
+            "amount": {
+              "min": 0,
+              "max": 0
+            },
+            "unit": "splash",
+            "raw": "a splash of vanilla extract",
+            "notes": null,
+            "optional": true,
+            "section": null
+          },
+          {
+            "name": "honey",
+            "amount": {
+              "min": 0,
+              "max": 0
+            },
+            "unit": "to taste",
+            "raw": "honey, to taste",
+            "notes": null,
+            "optional": true,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Bring water, cardamom, and cloves to a boil in a small saucepan.",
+          "Remove from heat, add black tea bags, and steep for 4 minutes.",
+          "Discard tea bags, stir in milk and vanilla extract, and warm gently without boiling.",
+          "Sweeten with honey to taste and pour into two mugs."
+        ],
+        "servings": 2
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 31.177
+    },
+    {
+      "id": "recipe-15",
+      "category": "tricky_non_english_word",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Chilaquiles Verdes\",\n  \"ingredients\": [\n    {\n      \"name\": \"totopos\",\n      \"amount\": 200,\n      \"unit\": \"g\",\n      \"raw\": \"200 g totopos\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"salsa verde\",\n      \"amount\": 1.5,\n      \"unit\": \"cups\",\n      \"raw\": \"1 1/2 cups salsa verde\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"jalapeño\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"1 jalapeño, thinly sliced\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"crema mexicana\",\n      \"amount\": 0.5,\n      \"unit\": \"cup\",\n      \"raw\": \"1/2 cup crema mexicana\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"queso fresco\",\n      \"amount\": 0.5,\n      \"unit\": \"cup\",\n      \"raw\": \"1/2 cup queso fresco, crumbled\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"cilantro leaves\",\n      \"amount\": 0.25,\n      \"unit\": \"cup\",\n      \"raw\": \"1/4 cup cilantro leaves\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"eggs\",\n      \"amount\": 4,\n      \"unit\": null,\n      \"raw\": \"4 eggs\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Simmer salsa verde in a wide skillet over medium heat for 3 minutes.\",\n    \"Gently fold in the totopos until coated and warmed through.\",\n    \"Fry the eggs in a separate pan until whites are set.\",\n    \"Top chilaquiles with fried eggs, crema mexicana, queso fresco, jalapeño, and cilantro.\"\n  ],\n  \"servings\": 4\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Chilaquiles Verdes",
+        "ingredients": [
+          {
+            "name": "totopos",
+            "amount": 200,
+            "unit": "g",
+            "raw": "200 g totopos",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "salsa verde",
+            "amount": 1.5,
+            "unit": "cups",
+            "raw": "1 1/2 cups salsa verde",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "jalapeño",
+            "amount": null,
+            "unit": null,
+            "raw": "1 jalapeño, thinly sliced",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "crema mexicana",
+            "amount": 0.5,
+            "unit": "cup",
+            "raw": "1/2 cup crema mexicana",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "queso fresco",
+            "amount": 0.5,
+            "unit": "cup",
+            "raw": "1/2 cup queso fresco, crumbled",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "cilantro leaves",
+            "amount": 0.25,
+            "unit": "cup",
+            "raw": "1/4 cup cilantro leaves",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "eggs",
+            "amount": 4,
+            "unit": null,
+            "raw": "4 eggs",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Simmer salsa verde in a wide skillet over medium heat for 3 minutes.",
+          "Gently fold in the totopos until coated and warmed through.",
+          "Fry the eggs in a separate pan until whites are set.",
+          "Top chilaquiles with fried eggs, crema mexicana, queso fresco, jalapeño, and cilantro."
+        ],
+        "servings": 4
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 30.78
+    },
+    {
+      "id": "recipe-16",
+      "category": "hard_ranges_unicode_multi_item",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Spicy Red Lentil Dal\",\n  \"ingredients\": [\n    {\n      \"name\": \"red lentils\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup red lentils\",\n      \"notes\": \"rinsed and drained\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"water or vegetable broth\",\n      \"amount\": 4,\n      \"unit\": \"cups\",\n      \"raw\": \"4 cups water or vegetable broth\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"olive oil\",\n      \"amount\": 1,\n      \"unit\": \"tablespoon\",\n      \"raw\": \"1 tablespoon olive oil\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"yellow onions\",\n      \"amount\": 2,\n      \"unit\": \"medium\",\n      \"raw\": \"2 medium yellow onions\",\n      \"notes\": \"diced\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"garlic\",\n      \"amount\": 2,\n      \"unit\": \"cloves\",\n      \"raw\": \"2–3 cloves garlic\",\n      \"notes\": \"minced\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"fresh ginger\",\n      \"amount\": 1,\n      \"unit\": \"knob\",\n      \"raw\": \"1 ½-inch knob fresh ginger\",\n      \"notes\": \"minced\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"tomatoes\",\n      \"amount\": 4,\n      \"unit\": \"medium\",\n      \"raw\": \"4 medium tomatoes\",\n      \"notes\": \"diced\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"cumin\",\n      \"amount\": 1,\n      \"unit\": \"heaping teaspoon\",\n      \"raw\": \"1 heaping teaspoon each: cumin, coriander, and turmeric\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"coriander\",\n      \"amount\": 1,\n      \"unit\": \"heaping teaspoon\",\n      \"raw\": \"1 heaping teaspoon each: cumin, coriander, and turmeric\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"turmeric\",\n      \"amount\": 1,\n      \"unit\": \"heaping teaspoon\",\n      \"raw\": \"1 heaping teaspoon each: cumin, coriander, and turmeric\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"cinnamon\",\n      \"amount\": 0.25,\n      \"unit\": \"teaspoon\",\n      \"raw\": \"¼ teaspoon cinnamon\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"cayenne pepper\",\n      \"amount\": 0.25,\n      \"unit\": \"– ½ teaspoon\",\n      \"raw\": \"¼ – ½ teaspoon cayenne pepper\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"salt\",\n      \"amount\": null,\n      \"unit\": \"to taste\",\n      \"raw\": \"Salt, to taste\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"In a Dutch oven or medium pot, heat the olive oil over medium heat. Add the diced onions and sauté until translucent and soft, about 5 to 7 minutes.\",\n    \"Add the diced tomatoes, minced garlic, and ginger to the pot. Cook for about 4 to 5 minutes until the tomatoes start to break down.\",\n    \"Stir in the rinsed red lentils, water, and all the dry spices (cumin, coriander, turmeric, cinnamon, cayenne, and salt). Bring to a boil.\",\n    \"Cover, reduce heat to low, and simmer gently for 15 to 20 minutes until the lentils are tender and creamy.\",\n    \"Season with extra salt or spices if needed.\"\n  ],\n  \"servings\": 4\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Spicy Red Lentil Dal",
+        "ingredients": [
+          {
+            "name": "red lentils",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup red lentils",
+            "notes": "rinsed and drained",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "water or vegetable broth",
+            "amount": 4,
+            "unit": "cups",
+            "raw": "4 cups water or vegetable broth",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "olive oil",
+            "amount": 1,
+            "unit": "tablespoon",
+            "raw": "1 tablespoon olive oil",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "yellow onions",
+            "amount": 2,
+            "unit": "medium",
+            "raw": "2 medium yellow onions",
+            "notes": "diced",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "garlic",
+            "amount": 2,
+            "unit": "cloves",
+            "raw": "2–3 cloves garlic",
+            "notes": "minced",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "fresh ginger",
+            "amount": 1,
+            "unit": "knob",
+            "raw": "1 ½-inch knob fresh ginger",
+            "notes": "minced",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "tomatoes",
+            "amount": 4,
+            "unit": "medium",
+            "raw": "4 medium tomatoes",
+            "notes": "diced",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "cumin",
+            "amount": 1,
+            "unit": "heaping teaspoon",
+            "raw": "1 heaping teaspoon each: cumin, coriander, and turmeric",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "coriander",
+            "amount": 1,
+            "unit": "heaping teaspoon",
+            "raw": "1 heaping teaspoon each: cumin, coriander, and turmeric",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "turmeric",
+            "amount": 1,
+            "unit": "heaping teaspoon",
+            "raw": "1 heaping teaspoon each: cumin, coriander, and turmeric",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "cinnamon",
+            "amount": 0.25,
+            "unit": "teaspoon",
+            "raw": "¼ teaspoon cinnamon",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "cayenne pepper",
+            "amount": 0.25,
+            "unit": "– ½ teaspoon",
+            "raw": "¼ – ½ teaspoon cayenne pepper",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "salt",
+            "amount": null,
+            "unit": "to taste",
+            "raw": "Salt, to taste",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "In a Dutch oven or medium pot, heat the olive oil over medium heat. Add the diced onions and sauté until translucent and soft, about 5 to 7 minutes.",
+          "Add the diced tomatoes, minced garlic, and ginger to the pot. Cook for about 4 to 5 minutes until the tomatoes start to break down.",
+          "Stir in the rinsed red lentils, water, and all the dry spices (cumin, coriander, turmeric, cinnamon, cayenne, and salt). Bring to a boil.",
+          "Cover, reduce heat to low, and simmer gently for 15 to 20 minutes until the lentils are tender and creamy.",
+          "Season with extra salt or spices if needed."
+        ],
+        "servings": 4
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 57.164
+    },
+    {
+      "id": "recipe-17",
+      "category": "hard_subsections_dual_units_unicode",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Easy Cinnamon Rolls\",\n  \"ingredients\": [\n    {\n      \"name\": \"all-purpose flour\",\n      \"amount\": 2.75,\n      \"unit\": \"cups\",\n      \"raw\": \"2 and ¾ cups\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Dough\"\n    },\n    {\n      \"name\": \"granulated sugar\",\n      \"amount\": 0.25,\n      \"unit\": \"cup\",\n      \"raw\": \"¼ cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Dough\"\n    },\n    {\n      \"name\": \"salt\",\n      \"amount\": 1,\n      \"unit\": \"teaspoon\",\n      \"raw\": \"1 teaspoon\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Dough\"\n    },\n    {\n      \"name\": \"instant yeast\",\n      \"amount\": 2.25,\n      \"unit\": \"teaspoons\",\n      \"raw\": \"2 and ¼ teaspoons\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Dough\"\n    },\n    {\n      \"name\": \"milk\",\n      \"amount\": 0.5,\n      \"unit\": \"cup\",\n      \"raw\": \"½ cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Dough\"\n    },\n    {\n      \"name\": \"water\",\n      \"amount\": 0.25,\n      \"unit\": \"cup\",\n      \"raw\": \"¼ cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Dough\"\n    },\n    {\n      \"name\": \"unsalted butter\",\n      \"amount\": 0.25,\n      \"unit\": \"cup\",\n      \"raw\": \"¼ cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Dough\"\n    },\n    {\n      \"name\": \"egg\",\n      \"amount\": 1,\n      \"unit\": \"large\",\n      \"raw\": \"1 large egg\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Dough\"\n    },\n    {\n      \"name\": \"unsalted butter\",\n      \"amount\": 0.083,\n      \"unit\": \"tablespoons\",\n      \"raw\": \"3 Tablespoons\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Filling\"\n    },\n    {\n      \"name\": \"ground cinnamon\",\n      \"amount\": 0.0167,\n      \"unit\": \"tablespoons\",\n      \"raw\": \"1 Tablespoon\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Filling\"\n    },\n    {\n      \"name\": \"granulated sugar\",\n      \"amount\": 0.083,\n      \"unit\": \"tablespoons\",\n      \"raw\": \"¼ cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Filling\"\n    },\n    {\n      \"name\": \"confectioners' sugar\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Icing\"\n    },\n    {\n      \"name\": \"pure vanilla extract\",\n      \"amount\": 0.005,\n      \"unit\": \"teaspoons\",\n      \"raw\": \"½ teaspoon\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Icing\"\n    },\n    {\n      \"name\": \"milk\",\n      \"amount\": {\"min\": 2, \"max\": 3},\n      \"unit\": \"tablespoons\",\n      \"raw\": \"2 to 3 Tablespoons\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the Icing\"\n    }\n  ],\n  \"steps\": [\n    \"Whisk flour, granulated sugar, salt, and instant yeast in a large bowl.\",\n    \"Warm milk, water, and butter until melted and about 110°F (43°C), then pour into dry ingredients with the egg and mix into a soft dough.\",\n    \"Knead dough for 3 minutes, then rest 10 minutes.\",\n    \"Roll into a 14x8-inch rectangle, spread softened butter, sprinkle with cinnamon and sugar, roll up tightly, and slice into 10 to 12 rolls.\",\n    \"Cover and rise for 60 to 90 minutes, then bake at 375°F (190°C) for 25 to 28 minutes.\",\n    \"Whisk confectioners' sugar, vanilla extract, and milk until smooth and drizzle over warm rolls.\"\n  ],\n  \"servings\": {\"min\": 10, \"max\": 12}\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Easy Cinnamon Rolls",
+        "ingredients": [
+          {
+            "name": "all-purpose flour",
+            "amount": 2.75,
+            "unit": "cups",
+            "raw": "2 and ¾ cups",
+            "notes": null,
+            "optional": false,
+            "section": "For the Dough"
+          },
+          {
+            "name": "granulated sugar",
+            "amount": 0.25,
+            "unit": "cup",
+            "raw": "¼ cup",
+            "notes": null,
+            "optional": false,
+            "section": "For the Dough"
+          },
+          {
+            "name": "salt",
+            "amount": 1,
+            "unit": "teaspoon",
+            "raw": "1 teaspoon",
+            "notes": null,
+            "optional": false,
+            "section": "For the Dough"
+          },
+          {
+            "name": "instant yeast",
+            "amount": 2.25,
+            "unit": "teaspoons",
+            "raw": "2 and ¼ teaspoons",
+            "notes": null,
+            "optional": false,
+            "section": "For the Dough"
+          },
+          {
+            "name": "milk",
+            "amount": 0.5,
+            "unit": "cup",
+            "raw": "½ cup",
+            "notes": null,
+            "optional": false,
+            "section": "For the Dough"
+          },
+          {
+            "name": "water",
+            "amount": 0.25,
+            "unit": "cup",
+            "raw": "¼ cup",
+            "notes": null,
+            "optional": false,
+            "section": "For the Dough"
+          },
+          {
+            "name": "unsalted butter",
+            "amount": 0.25,
+            "unit": "cup",
+            "raw": "¼ cup",
+            "notes": null,
+            "optional": false,
+            "section": "For the Dough"
+          },
+          {
+            "name": "egg",
+            "amount": 1,
+            "unit": "large",
+            "raw": "1 large egg",
+            "notes": null,
+            "optional": false,
+            "section": "For the Dough"
+          },
+          {
+            "name": "unsalted butter",
+            "amount": 0.083,
+            "unit": "tablespoons",
+            "raw": "3 Tablespoons",
+            "notes": null,
+            "optional": false,
+            "section": "For the Filling"
+          },
+          {
+            "name": "ground cinnamon",
+            "amount": 0.0167,
+            "unit": "tablespoons",
+            "raw": "1 Tablespoon",
+            "notes": null,
+            "optional": false,
+            "section": "For the Filling"
+          },
+          {
+            "name": "granulated sugar",
+            "amount": 0.083,
+            "unit": "tablespoons",
+            "raw": "¼ cup",
+            "notes": null,
+            "optional": false,
+            "section": "For the Filling"
+          },
+          {
+            "name": "confectioners' sugar",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup",
+            "notes": null,
+            "optional": false,
+            "section": "For the Icing"
+          },
+          {
+            "name": "pure vanilla extract",
+            "amount": 0.005,
+            "unit": "teaspoons",
+            "raw": "½ teaspoon",
+            "notes": null,
+            "optional": false,
+            "section": "For the Icing"
+          },
+          {
+            "name": "milk",
+            "amount": {
+              "min": 2,
+              "max": 3
+            },
+            "unit": "tablespoons",
+            "raw": "2 to 3 Tablespoons",
+            "notes": null,
+            "optional": false,
+            "section": "For the Icing"
+          }
+        ],
+        "steps": [
+          "Whisk flour, granulated sugar, salt, and instant yeast in a large bowl.",
+          "Warm milk, water, and butter until melted and about 110°F (43°C), then pour into dry ingredients with the egg and mix into a soft dough.",
+          "Knead dough for 3 minutes, then rest 10 minutes.",
+          "Roll into a 14x8-inch rectangle, spread softened butter, sprinkle with cinnamon and sugar, roll up tightly, and slice into 10 to 12 rolls.",
+          "Cover and rise for 60 to 90 minutes, then bake at 375°F (190°C) for 25 to 28 minutes.",
+          "Whisk confectioners' sugar, vanilla extract, and milk until smooth and drizzle over warm rolls."
+        ],
+        "servings": {
+          "min": 10,
+          "max": 12
+        }
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 62.117
+    },
+    {
+      "id": "recipe-18",
+      "category": "hard_subsections_dual_units",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Butter Chicken\",\n  \"ingredients\": [\n    {\n      \"name\": \"plain yoghurt\",\n      \"amount\": 0.5,\n      \"unit\": \"cup\",\n      \"raw\": \"1/2 cup plain yoghurt, full fat\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Marinade\"\n    },\n    {\n      \"name\": \"lemon juice\",\n      \"amount\": 1,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tbsp lemon juice\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Marinade\"\n    },\n    {\n      \"name\": \"turmeric powder\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": \"1 tsp turmeric powder\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Marinade\"\n    },\n    {\n      \"name\": \"garam masala\",\n      \"amount\": 2,\n      \"unit\": \"tsp\",\n      \"raw\": \"2 tsp garam masala\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Marinade\"\n    },\n    {\n      \"name\": \"chilli powder\",\n      \"amount\": 0.5,\n      \"unit\": \"tsp\",\n      \"raw\": \"1/2 tsp chilli powder\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Marinade\"\n    },\n    {\n      \"name\": \"ground cumin\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": \"1 tsp ground cumin\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Marinade\"\n    },\n    {\n      \"name\": \"ginger\",\n      \"amount\": 1,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tbsp ginger, freshly grated\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Marinade\"\n    },\n    {\n      \"name\": \"garlic\",\n      \"amount\": 2,\n      \"unit\": \"cloves\",\n      \"raw\": \"2 cloves garlic, crushed\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Marinade\"\n    },\n    {\n      \"name\": \"chicken thigh fillets\",\n      \"amount\": 1.5,\n      \"unit\": \"lb\",\n      \"raw\": \"1.5 lb / 750 g chicken thigh fillets, cut into bite-size pieces\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Marinade\"\n    },\n    {\n      \"name\": \"ghee or butter\",\n      \"amount\": 2,\n      \"unit\": \"tbsp\",\n      \"raw\": \"2 tbsp (30 g) ghee or butter\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Curry Sauce\"\n    },\n    {\n      \"name\": \"tomato passata\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup tomato passata (tomato puree)\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Curry Sauce\"\n    },\n    {\n      \"name\": \"heavy cream\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup heavy cream\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Curry Sauce\"\n    },\n    {\n      \"name\": \"sugar\",\n      \"amount\": 1,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 tbsp sugar\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Curry Sauce\"\n    },\n    {\n      \"name\": \"salt\",\n      \"amount\": 1.25,\n      \"unit\": \"tsp\",\n      \"raw\": \"1 1/4 tsp salt\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Curry Sauce\"\n    }\n  ],\n  \"steps\": [\n    \"Combine the marinade ingredients with the chicken in a bowl, cover, and refrigerate for at least 3 hours.\",\n    \"Heat ghee or butter over high heat in a large frypan and sear chicken pieces in batches until browned.\",\n    \"Lower heat to medium and pour in tomato passata, heavy cream, sugar, and salt. Simmer for 10 minutes until thickened.\",\n    \"Return chicken and juices to the sauce and simmer 5 minutes until cooked through.\",\n    \"Serve hot over basmati rice.\"\n  ],\n  \"servings\": 4\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Butter Chicken",
+        "ingredients": [
+          {
+            "name": "plain yoghurt",
+            "amount": 0.5,
+            "unit": "cup",
+            "raw": "1/2 cup plain yoghurt, full fat",
+            "notes": null,
+            "optional": false,
+            "section": "Marinade"
+          },
+          {
+            "name": "lemon juice",
+            "amount": 1,
+            "unit": "tbsp",
+            "raw": "1 tbsp lemon juice",
+            "notes": null,
+            "optional": false,
+            "section": "Marinade"
+          },
+          {
+            "name": "turmeric powder",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": "1 tsp turmeric powder",
+            "notes": null,
+            "optional": false,
+            "section": "Marinade"
+          },
+          {
+            "name": "garam masala",
+            "amount": 2,
+            "unit": "tsp",
+            "raw": "2 tsp garam masala",
+            "notes": null,
+            "optional": false,
+            "section": "Marinade"
+          },
+          {
+            "name": "chilli powder",
+            "amount": 0.5,
+            "unit": "tsp",
+            "raw": "1/2 tsp chilli powder",
+            "notes": null,
+            "optional": false,
+            "section": "Marinade"
+          },
+          {
+            "name": "ground cumin",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": "1 tsp ground cumin",
+            "notes": null,
+            "optional": false,
+            "section": "Marinade"
+          },
+          {
+            "name": "ginger",
+            "amount": 1,
+            "unit": "tbsp",
+            "raw": "1 tbsp ginger, freshly grated",
+            "notes": null,
+            "optional": false,
+            "section": "Marinade"
+          },
+          {
+            "name": "garlic",
+            "amount": 2,
+            "unit": "cloves",
+            "raw": "2 cloves garlic, crushed",
+            "notes": null,
+            "optional": false,
+            "section": "Marinade"
+          },
+          {
+            "name": "chicken thigh fillets",
+            "amount": 1.5,
+            "unit": "lb",
+            "raw": "1.5 lb / 750 g chicken thigh fillets, cut into bite-size pieces",
+            "notes": null,
+            "optional": false,
+            "section": "Marinade"
+          },
+          {
+            "name": "ghee or butter",
+            "amount": 2,
+            "unit": "tbsp",
+            "raw": "2 tbsp (30 g) ghee or butter",
+            "notes": null,
+            "optional": false,
+            "section": "Curry Sauce"
+          },
+          {
+            "name": "tomato passata",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup tomato passata (tomato puree)",
+            "notes": null,
+            "optional": false,
+            "section": "Curry Sauce"
+          },
+          {
+            "name": "heavy cream",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup heavy cream",
+            "notes": null,
+            "optional": false,
+            "section": "Curry Sauce"
+          },
+          {
+            "name": "sugar",
+            "amount": 1,
+            "unit": "tbsp",
+            "raw": "1 tbsp sugar",
+            "notes": null,
+            "optional": false,
+            "section": "Curry Sauce"
+          },
+          {
+            "name": "salt",
+            "amount": 1.25,
+            "unit": "tsp",
+            "raw": "1 1/4 tsp salt",
+            "notes": null,
+            "optional": false,
+            "section": "Curry Sauce"
+          }
+        ],
+        "steps": [
+          "Combine the marinade ingredients with the chicken in a bowl, cover, and refrigerate for at least 3 hours.",
+          "Heat ghee or butter over high heat in a large frypan and sear chicken pieces in batches until browned.",
+          "Lower heat to medium and pour in tomato passata, heavy cream, sugar, and salt. Simmer for 10 minutes until thickened.",
+          "Return chicken and juices to the sauce and simmer 5 minutes until cooked through.",
+          "Serve hot over basmati rice."
+        ],
+        "servings": 4
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 60.26
+    },
+    {
+      "id": "recipe-19",
+      "category": "hard_unicode_fractions_ranges",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"South Indian Aloo Masala (Dosa Stuffing)\",\n  \"ingredients\": [\n    {\n      \"name\": \"vegetable oil\",\n      \"amount\": 4,\n      \"unit\": \"tbsp\",\n      \"raw\": \"4 tbsp vegetable oil\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"mustard seeds\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": \"1 tsp mustard seeds\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"curry leaves\",\n      \"amount\": {\"min\": 10, \"max\": 15},\n      \"unit\": null,\n      \"raw\": \"10-15 curry leaves\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"asafoetida\",\n      \"amount\": 0.25,\n      \"unit\": \"tsp\",\n      \"raw\": \"¼ tsp asafoetida\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"onion\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"1 onion, thinly sliced\",\n      \"notes\": \"thinly sliced\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"tomato purée\",\n      \"amount\": 1.25,\n      \"unit\": \"tbsp\",\n      \"raw\": \"1 heaped tbsp tomato purée\",\n      \"notes\": \"heaped\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"sambar masala\",\n      \"amount\": 3,\n      \"unit\": \"tsp\",\n      \"raw\": \"3 tsp sambar masala, mixed with ¼ cup water\",\n      \"notes\": \"mixed with ¼ cup water\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"potatoes\",\n      \"amount\": 4,\n      \"unit\": null,\n      \"raw\": \"4 large potatoes, boiled and cut into bite-size chunks\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"salt\",\n      \"amount\": 1.25,\n      \"unit\": \"tsp\",\n      \"raw\": \"1¼ tsp salt\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"coriander\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"Handful of fresh coriander, finely chopped\",\n      \"notes\": \"finely chopped\",\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Heat the oil in a pan over medium heat and fry the mustard seeds, curry leaves, and asafoetida until they crackle, then cook the onions 3–4 minutes until slightly golden.\",\n    \"Stir in the tomato purée along with the diluted sambar masala mixture.\",\n    \"Tip in the potatoes and 1¼ tsp salt, lightly crush with a wooden spoon, and cook for 3–4 minutes.\",\n    \"Garnish with freshly chopped coriander and serve hot.\"\n  ],\n  \"servings\": 10\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "South Indian Aloo Masala (Dosa Stuffing)",
+        "ingredients": [
+          {
+            "name": "vegetable oil",
+            "amount": 4,
+            "unit": "tbsp",
+            "raw": "4 tbsp vegetable oil",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "mustard seeds",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": "1 tsp mustard seeds",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "curry leaves",
+            "amount": {
+              "min": 10,
+              "max": 15
+            },
+            "unit": null,
+            "raw": "10-15 curry leaves",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "asafoetida",
+            "amount": 0.25,
+            "unit": "tsp",
+            "raw": "¼ tsp asafoetida",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "onion",
+            "amount": null,
+            "unit": null,
+            "raw": "1 onion, thinly sliced",
+            "notes": "thinly sliced",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "tomato purée",
+            "amount": 1.25,
+            "unit": "tbsp",
+            "raw": "1 heaped tbsp tomato purée",
+            "notes": "heaped",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "sambar masala",
+            "amount": 3,
+            "unit": "tsp",
+            "raw": "3 tsp sambar masala, mixed with ¼ cup water",
+            "notes": "mixed with ¼ cup water",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "potatoes",
+            "amount": 4,
+            "unit": null,
+            "raw": "4 large potatoes, boiled and cut into bite-size chunks",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "salt",
+            "amount": 1.25,
+            "unit": "tsp",
+            "raw": "1¼ tsp salt",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "coriander",
+            "amount": null,
+            "unit": null,
+            "raw": "Handful of fresh coriander, finely chopped",
+            "notes": "finely chopped",
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Heat the oil in a pan over medium heat and fry the mustard seeds, curry leaves, and asafoetida until they crackle, then cook the onions 3–4 minutes until slightly golden.",
+          "Stir in the tomato purée along with the diluted sambar masala mixture.",
+          "Tip in the potatoes and 1¼ tsp salt, lightly crush with a wooden spoon, and cook for 3–4 minutes.",
+          "Garnish with freshly chopped coriander and serve hot."
+        ],
+        "servings": 10
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 44.711
+    },
+    {
+      "id": "recipe-20",
+      "category": "hard_servings_range_optional",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Best Lentil Soup\",\n  \"ingredients\": [\n    {\n      \"name\": \"olive oil\",\n      \"amount\": 0.25,\n      \"unit\": \"cup\",\n      \"raw\": \"¼ cup extra-virgin olive oil\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"onion\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"1 medium yellow onion, chopped\",\n      \"notes\": \"chopped\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"carrots\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"2 carrots, peeled and chopped\",\n      \"notes\": \"chopped\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"garlic\",\n      \"amount\": 4,\n      \"unit\": \"cloves\",\n      \"raw\": \"4 cloves garlic, minced\",\n      \"notes\": \"minced\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"cumin\",\n      \"amount\": 2,\n      \"unit\": \"teaspoons\",\n      \"raw\": \"2 teaspoons ground cumin\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"curry powder\",\n      \"amount\": 1,\n      \"unit\": \"teaspoon\",\n      \"raw\": \"1 teaspoon curry powder\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"thyme\",\n      \"amount\": 0.5,\n      \"unit\": \"teaspoon\",\n      \"raw\": \"½ teaspoon dried thyme\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"diced tomatoes\",\n      \"amount\": 28,\n      \"unit\": \"ounces\",\n      \"raw\": \"1 large can (28 ounces) diced tomatoes\",\n      \"notes\": \"1 large can\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"lentils\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup brown or green lentils, rinsed\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"vegetable broth\",\n      \"amount\": 4,\n      \"unit\": \"cups\",\n      \"raw\": \"4 cups vegetable broth\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"kale\",\n      \"amount\": 2,\n      \"unit\": \"cups\",\n      \"raw\": \"2 cups chopped kale\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"lemon juice\",\n      \"amount\": 1,\n      \"unit\": \"tablespoon\",\n      \"raw\": \"1 tablespoon lemon juice\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"salt\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"Salt and freshly ground black pepper, to taste\",\n      \"notes\": \"to taste\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"black pepper\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"Salt and freshly ground black pepper, to taste\",\n      \"notes\": \"to taste\",\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"parsley\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"Fresh chopped parsley (optional)\",\n      \"notes\": \"optional\",\n      \"optional\": true,\n      \"section\": null\n    },\n    {\n      \"name\": \"red pepper flakes\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"Red pepper flakes (optional)\",\n      \"notes\": \"optional\",\n      \"optional\": true,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Heat olive oil in a Dutch oven over medium heat. Sauté onion and carrots for 5 to 7 minutes until softened.\",\n    \"Stir in garlic, cumin, curry powder, and thyme for 1 minute until fragrant.\",\n    \"Add tomatoes, lentils, and broth. Boil, then cover and simmer on low for 25 to 30 minutes until lentils are tender.\",\n    \"Blend 2 to 3 cups of the soup until smooth and stir back into the pot.\",\n    \"Add kale and cook 5 minutes until wilted, then stir in lemon juice, salt, and pepper. Garnish with parsley and red pepper flakes if desired.\"\n  ],\n  \"servings\": {\"min\": 4, \"max\": 6}\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Best Lentil Soup",
+        "ingredients": [
+          {
+            "name": "olive oil",
+            "amount": 0.25,
+            "unit": "cup",
+            "raw": "¼ cup extra-virgin olive oil",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "onion",
+            "amount": null,
+            "unit": null,
+            "raw": "1 medium yellow onion, chopped",
+            "notes": "chopped",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "carrots",
+            "amount": null,
+            "unit": null,
+            "raw": "2 carrots, peeled and chopped",
+            "notes": "chopped",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "garlic",
+            "amount": 4,
+            "unit": "cloves",
+            "raw": "4 cloves garlic, minced",
+            "notes": "minced",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "cumin",
+            "amount": 2,
+            "unit": "teaspoons",
+            "raw": "2 teaspoons ground cumin",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "curry powder",
+            "amount": 1,
+            "unit": "teaspoon",
+            "raw": "1 teaspoon curry powder",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "thyme",
+            "amount": 0.5,
+            "unit": "teaspoon",
+            "raw": "½ teaspoon dried thyme",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "diced tomatoes",
+            "amount": 28,
+            "unit": "ounces",
+            "raw": "1 large can (28 ounces) diced tomatoes",
+            "notes": "1 large can",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "lentils",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup brown or green lentils, rinsed",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "vegetable broth",
+            "amount": 4,
+            "unit": "cups",
+            "raw": "4 cups vegetable broth",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "kale",
+            "amount": 2,
+            "unit": "cups",
+            "raw": "2 cups chopped kale",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "lemon juice",
+            "amount": 1,
+            "unit": "tablespoon",
+            "raw": "1 tablespoon lemon juice",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "salt",
+            "amount": null,
+            "unit": null,
+            "raw": "Salt and freshly ground black pepper, to taste",
+            "notes": "to taste",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "black pepper",
+            "amount": null,
+            "unit": null,
+            "raw": "Salt and freshly ground black pepper, to taste",
+            "notes": "to taste",
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "parsley",
+            "amount": null,
+            "unit": null,
+            "raw": "Fresh chopped parsley (optional)",
+            "notes": "optional",
+            "optional": true,
+            "section": null
+          },
+          {
+            "name": "red pepper flakes",
+            "amount": null,
+            "unit": null,
+            "raw": "Red pepper flakes (optional)",
+            "notes": "optional",
+            "optional": true,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Heat olive oil in a Dutch oven over medium heat. Sauté onion and carrots for 5 to 7 minutes until softened.",
+          "Stir in garlic, cumin, curry powder, and thyme for 1 minute until fragrant.",
+          "Add tomatoes, lentils, and broth. Boil, then cover and simmer on low for 25 to 30 minutes until lentils are tender.",
+          "Blend 2 to 3 cups of the soup until smooth and stir back into the pot.",
+          "Add kale and cook 5 minutes until wilted, then stir in lemon juice, salt, and pepper. Garnish with parsley and red pepper flakes if desired."
+        ],
+        "servings": {
+          "min": 4,
+          "max": 6
+        }
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 65.471
+    },
+    {
+      "id": "recipe-21",
+      "category": "hard_optional_missing_qty",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Classic Victoria Sandwich\",\n  \"ingredients\": [\n    {\n      \"name\": \"unsalted butter\",\n      \"amount\": 200,\n      \"unit\": \"g\",\n      \"raw\": \"200g unsalted butter, softened\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"caster sugar\",\n      \"amount\": 200,\n      \"unit\": \"g\",\n      \"raw\": \"200g caster sugar\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"vanilla extract\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": \"1 tsp vanilla extract\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"eggs\",\n      \"amount\": 4,\n      \"unit\": null,\n      \"raw\": \"4 medium eggs\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"self-raising flour\",\n      \"amount\": 200,\n      \"unit\": \"g\",\n      \"raw\": \"200g self-raising flour\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"raspberry jam\",\n      \"amount\": null,\n      \"unit\": \"tbsp\",\n      \"raw\": \"About 6 tbsp raspberry jam\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"double cream\",\n      \"amount\": null,\n      \"unit\": \"ml\",\n      \"raw\": \"250ml double cream, whipped (optional)\",\n      \"notes\": \"optional\",\n      \"optional\": true,\n      \"section\": null\n    },\n    {\n      \"name\": \"icing sugar\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"Icing sugar, for dusting\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Heat your oven to 190C/170C fan/gas 5 and grease two 20cm sandwich tins.\",\n    \"Beat butter, caster sugar, and vanilla extract until pale and creamy, then beat in the eggs one by one and fold in self-raising flour.\",\n    \"Divide between the tins and bake for about 20 mins until risen and golden brown.\",\n    \"Cool in the tins for 5 mins, then turn out onto a wire rack to cool completely.\",\n    \"Spread raspberry jam and whipped cream over one cake, top with the second cake, and dust with icing sugar.\"\n  ],\n  \"servings\": 8\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Classic Victoria Sandwich",
+        "ingredients": [
+          {
+            "name": "unsalted butter",
+            "amount": 200,
+            "unit": "g",
+            "raw": "200g unsalted butter, softened",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "caster sugar",
+            "amount": 200,
+            "unit": "g",
+            "raw": "200g caster sugar",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "vanilla extract",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": "1 tsp vanilla extract",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "eggs",
+            "amount": 4,
+            "unit": null,
+            "raw": "4 medium eggs",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "self-raising flour",
+            "amount": 200,
+            "unit": "g",
+            "raw": "200g self-raising flour",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "raspberry jam",
+            "amount": null,
+            "unit": "tbsp",
+            "raw": "About 6 tbsp raspberry jam",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "double cream",
+            "amount": null,
+            "unit": "ml",
+            "raw": "250ml double cream, whipped (optional)",
+            "notes": "optional",
+            "optional": true,
+            "section": null
+          },
+          {
+            "name": "icing sugar",
+            "amount": null,
+            "unit": null,
+            "raw": "Icing sugar, for dusting",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Heat your oven to 190C/170C fan/gas 5 and grease two 20cm sandwich tins.",
+          "Beat butter, caster sugar, and vanilla extract until pale and creamy, then beat in the eggs one by one and fold in self-raising flour.",
+          "Divide between the tins and bake for about 20 mins until risen and golden brown.",
+          "Cool in the tins for 5 mins, then turn out onto a wire rack to cool completely.",
+          "Spread raspberry jam and whipped cream over one cake, top with the second cake, and dust with icing sugar."
+        ],
+        "servings": 8
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 36.138
+    },
+    {
+      "id": "recipe-22",
+      "category": "hard_no_headers_paragraph",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Quick Lemon Garlic Linguine\",\n  \"ingredients\": [\n    {\n      \"name\": \"linguine\",\n      \"amount\": 200,\n      \"unit\": \"g\",\n      \"raw\": \"200 g linguine\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"olive oil\",\n      \"amount\": 3,\n      \"unit\": \"tbsp\",\n      \"raw\": \"3 tbsp olive oil\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"garlic\",\n      \"amount\": {\"min\": 2, \"max\": 3},\n      \"unit\": \"cloves\",\n      \"raw\": \"2–3 cloves garlic\",\n      \"notes\": \"thinly sliced\",\n      \"optional\": true,\n      \"section\": null\n    },\n    {\n      \"name\": \"chili flakes\",\n      \"amount\": {\"min\": 0.5, \"max\": 0.5},\n      \"unit\": \"tsp\",\n      \"raw\": \"½ tsp chili flakes (optional)\",\n      \"notes\": \"optional\",\n      \"optional\": true,\n      \"section\": null\n    },\n    {\n      \"name\": \"lemon\",\n      \"amount\": 1,\n      \"unit\": null,\n      \"raw\": \"juice of 1 lemon\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"Parmesan\",\n      \"amount\": 0.25,\n      \"unit\": \"cup\",\n      \"raw\": \"¼ cup grated Parmesan\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [\n    \"Boil 200 g linguine in salted water until al dente.\",\n    \"Warm 3 tbsp olive oil in a skillet, add 2–3 cloves garlic (thinly sliced) and ½ tsp chili flakes (optional), and sauté gently for 2 minutes.\",\n    \"Toss the drained pasta into the pan with the juice of 1 lemon and ¼ cup grated Parmesan, then serve hot.\"\n  ],\n  \"servings\": 2\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Quick Lemon Garlic Linguine",
+        "ingredients": [
+          {
+            "name": "linguine",
+            "amount": 200,
+            "unit": "g",
+            "raw": "200 g linguine",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "olive oil",
+            "amount": 3,
+            "unit": "tbsp",
+            "raw": "3 tbsp olive oil",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "garlic",
+            "amount": {
+              "min": 2,
+              "max": 3
+            },
+            "unit": "cloves",
+            "raw": "2–3 cloves garlic",
+            "notes": "thinly sliced",
+            "optional": true,
+            "section": null
+          },
+          {
+            "name": "chili flakes",
+            "amount": {
+              "min": 0.5,
+              "max": 0.5
+            },
+            "unit": "tsp",
+            "raw": "½ tsp chili flakes (optional)",
+            "notes": "optional",
+            "optional": true,
+            "section": null
+          },
+          {
+            "name": "lemon",
+            "amount": 1,
+            "unit": null,
+            "raw": "juice of 1 lemon",
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "Parmesan",
+            "amount": 0.25,
+            "unit": "cup",
+            "raw": "¼ cup grated Parmesan",
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [
+          "Boil 200 g linguine in salted water until al dente.",
+          "Warm 3 tbsp olive oil in a skillet, add 2–3 cloves garlic (thinly sliced) and ½ tsp chili flakes (optional), and sauté gently for 2 minutes.",
+          "Toss the drained pasta into the pan with the juice of 1 lemon and ¼ cup grated Parmesan, then serve hot."
+        ],
+        "servings": 2
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 28.559
+    },
+    {
+      "id": "recipe-23",
+      "category": "hard_hinglish",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": null,\n  \"ingredients\": [\n    {\n      \"name\": \"toor dal\",\n      \"amount\": 1,\n      \"unit\": \"katori\",\n      \"raw\": \"1 katori toor dal\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Samagri\"\n    },\n    {\n      \"name\": \"paani\",\n      \"amount\": {\"min\": 2.5, \"max\": 3},\n      \"unit\": \"katori\",\n      \"raw\": \"2.5–3 katori paani\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Samagri\"\n    },\n    {\n      \"name\": \"haldi\",\n      \"amount\": 0.5,\n      \"unit\": \"chammach\",\n      \"raw\": \"½ chammach haldi\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Samagri\"\n    },\n    {\n      \"name\": \"namak\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"namak swad anusar\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Samagri\"\n    },\n    {\n      \"name\": \"ghee\",\n      \"amount\": 2,\n      \"unit\": \"bade chammach\",\n      \"raw\": \"2 bade chammach ghee\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Samagri\"\n    },\n    {\n      \"name\": \"jeera\",\n      \"amount\": 1,\n      \"unit\": \"chota chammach\",\n      \"raw\": \"1 chota chammach jeera\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"Samagri\"\n    },\n    {\n      \"name\": \"lehsun\",\n      \"amount\": {\"min\": 4, \"max\": 5},\n      \"unit\": \"kaliyan\",\n      \"raw\": \"4–5 kaliyan lehsun\",\n      \"notes\": \"bareek kati hui\",\n      \"optional\": false,\n      \"section\": \"Samagri\"\n    },\n    {\n      \"name\": \"pyaaz\",\n      \"amount\": 1,\n      \"unit\": \"medium\",\n      \"raw\": \"1 medium pyaaz\",\n      \"notes\": \"bareek kata hua\",\n      \"optional\": false,\n      \"section\": \"Samagri\"\n    },\n    {\n      \"name\": \"tamatar\",\n      \"amount\": 1,\n      \"unit\": \"medium\",\n      \"raw\": \"1 medium tamatar\",\n      \"notes\": \"kata hua\",\n      \"optional\": false,\n      \"section\": \"Samagri\"\n    },\n    {\n      \"name\": \"hara dhaniya\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": \"hara dhaniya (optional)\",\n      \"notes\": \"optional\",\n      \"optional\": true,\n      \"section\": \"Samagri\"\n    }\n  ],\n  \"steps\": [\n    \"Sabse pehle 1 katori toor dal ko achhi tarah dho kar cooker mein 2.5–3 katori paani, ½ chammach haldi aur namak ke sath 4–5 seeti tak ubaal lein.\",\n    \"Ek pan mein ghee garam karein, jeera aur lehsun daal kar 1 minute bhunein.\",\n    \"Pyaaz daal kar golden brown hone tak pakayein, phir tamatar daal kar soft hone tak bhunein.\",\n    \"Taiyyar tadka ubali hui dal mein milayein aur hara dhaniya se garnish karke garma-garam serve karein.\"\n  ],\n  \"servings\": {\"min\": 3, \"max\": 4}\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": null,
+        "ingredients": [
+          {
+            "name": "toor dal",
+            "amount": 1,
+            "unit": "katori",
+            "raw": "1 katori toor dal",
+            "notes": null,
+            "optional": false,
+            "section": "Samagri"
+          },
+          {
+            "name": "paani",
+            "amount": {
+              "min": 2.5,
+              "max": 3
+            },
+            "unit": "katori",
+            "raw": "2.5–3 katori paani",
+            "notes": null,
+            "optional": false,
+            "section": "Samagri"
+          },
+          {
+            "name": "haldi",
+            "amount": 0.5,
+            "unit": "chammach",
+            "raw": "½ chammach haldi",
+            "notes": null,
+            "optional": false,
+            "section": "Samagri"
+          },
+          {
+            "name": "namak",
+            "amount": null,
+            "unit": null,
+            "raw": "namak swad anusar",
+            "notes": null,
+            "optional": false,
+            "section": "Samagri"
+          },
+          {
+            "name": "ghee",
+            "amount": 2,
+            "unit": "bade chammach",
+            "raw": "2 bade chammach ghee",
+            "notes": null,
+            "optional": false,
+            "section": "Samagri"
+          },
+          {
+            "name": "jeera",
+            "amount": 1,
+            "unit": "chota chammach",
+            "raw": "1 chota chammach jeera",
+            "notes": null,
+            "optional": false,
+            "section": "Samagri"
+          },
+          {
+            "name": "lehsun",
+            "amount": {
+              "min": 4,
+              "max": 5
+            },
+            "unit": "kaliyan",
+            "raw": "4–5 kaliyan lehsun",
+            "notes": "bareek kati hui",
+            "optional": false,
+            "section": "Samagri"
+          },
+          {
+            "name": "pyaaz",
+            "amount": 1,
+            "unit": "medium",
+            "raw": "1 medium pyaaz",
+            "notes": "bareek kata hua",
+            "optional": false,
+            "section": "Samagri"
+          },
+          {
+            "name": "tamatar",
+            "amount": 1,
+            "unit": "medium",
+            "raw": "1 medium tamatar",
+            "notes": "kata hua",
+            "optional": false,
+            "section": "Samagri"
+          },
+          {
+            "name": "hara dhaniya",
+            "amount": null,
+            "unit": null,
+            "raw": "hara dhaniya (optional)",
+            "notes": "optional",
+            "optional": true,
+            "section": "Samagri"
+          }
+        ],
+        "steps": [
+          "Sabse pehle 1 katori toor dal ko achhi tarah dho kar cooker mein 2.5–3 katori paani, ½ chammach haldi aur namak ke sath 4–5 seeti tak ubaal lein.",
+          "Ek pan mein ghee garam karein, jeera aur lehsun daal kar 1 minute bhunein.",
+          "Pyaaz daal kar golden brown hone tak pakayein, phir tamatar daal kar soft hone tak bhunein.",
+          "Taiyyar tadka ubali hui dal mein milayein aur hara dhaniya se garnish karke garma-garam serve karein."
+        ],
+        "servings": {
+          "min": 3,
+          "max": 4
+        }
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 50.834
+    },
+    {
+      "id": "recipe-24",
+      "category": "hard_not_a_recipe",
+      "raw_response": "{\n  \"is_recipe\": false,\n  \"name\": null,\n  \"ingredients\": [\n    {\n      \"name\": \"tomatoes\",\n      \"amount\": 2,\n      \"unit\": \"kg\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"whole milk\",\n      \"amount\": 1,\n      \"unit\": \"liter\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"toor dal\",\n      \"amount\": 0.5,\n      \"unit\": \"g\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"haldi powder\",\n      \"amount\": null,\n      \"unit\": null,\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    },\n    {\n      \"name\": \"unsalted butter\",\n      \"amount\": 0.25,\n      \"unit\": \"g\",\n      \"raw\": null,\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": null\n    }\n  ],\n  \"steps\": [],\n  \"servings\": null\n}",
+      "parsed": {
+        "is_recipe": false,
+        "name": null,
+        "ingredients": [
+          {
+            "name": "tomatoes",
+            "amount": 2,
+            "unit": "kg",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "whole milk",
+            "amount": 1,
+            "unit": "liter",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "toor dal",
+            "amount": 0.5,
+            "unit": "g",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "haldi powder",
+            "amount": null,
+            "unit": null,
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          },
+          {
+            "name": "unsalted butter",
+            "amount": 0.25,
+            "unit": "g",
+            "raw": null,
+            "notes": null,
+            "optional": false,
+            "section": null
+          }
+        ],
+        "steps": [],
+        "servings": null
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 17.901
+    },
+    {
+      "id": "recipe-25",
+      "category": "hard_combined_edge_cases",
+      "raw_response": "{\n  \"is_recipe\": true,\n  \"name\": \"Creamy Garlic Chili Pasta Bake\",\n  \"ingredients\": [\n    {\n      \"name\": \"penne pasta\",\n      \"amount\": 400,\n      \"unit\": \"g\",\n      \"raw\": \"400 g penne pasta\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the pasta\"\n    },\n    {\n      \"name\": \"kosher salt\",\n      \"amount\": 1.25,\n      \"unit\": \"tsp\",\n      \"raw\": \"1¼ tsp kosher salt\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the pasta\"\n    },\n    {\n      \"name\": \"unsalted butter\",\n      \"amount\": 2,\n      \"unit\": \"tbsp\",\n      \"raw\": \"2 tbsp (30 g) unsalted butter\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the sauce\"\n    },\n    {\n      \"name\": \"garlic\",\n      \"amount\": {\"min\": 2, \"max\": 3},\n      \"unit\": \"cloves\",\n      \"raw\": \"2–3 cloves garlic, minced\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the sauce\"\n    },\n    {\n      \"name\": \"milk\",\n      \"amount\": 1,\n      \"unit\": \"cup\",\n      \"raw\": \"1 cup (240 ml) milk\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the sauce\"\n    },\n    {\n      \"name\": \"heavy cream\",\n      \"amount\": 0.5,\n      \"unit\": \"cup\",\n      \"raw\": \"½ cup heavy cream\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the sauce\"\n    },\n    {\n      \"name\": \"mozzarella\",\n      \"amount\": 0.75,\n      \"unit\": \"cup\",\n      \"raw\": \"¾ cup grated mozzarella\",\n      \"notes\": null,\n      \"optional\": false,\n      \"section\": \"For the sauce\"\n    },\n    {\n      \"name\": \"chili flakes\",\n      \"amount\": 1,\n      \"unit\": \"tsp\",\n      \"raw\": \"1 tsp chili flakes (optional)\",\n      \"notes\": null,\n      \"optional\": true,\n      \"section\": \"For the sauce\"\n    }\n  ],\n  \"steps\": [\n    \"Boil penne pasta with 1¼ tsp kosher salt until just al dente, then drain.\",\n    \"Melt butter in a saucepan over medium heat and sauté garlic for 1 minute.\",\n    \"Whisk in milk, heavy cream, mozzarella, and chili flakes until smooth.\",\n    \"Combine pasta and sauce in a baking dish and bake at 375°F for 15 minutes until bubbly.\"\n  ],\n  \"servings\": {\"min\": 4, \"max\": 6}\n}",
+      "parsed": {
+        "is_recipe": true,
+        "name": "Creamy Garlic Chili Pasta Bake",
+        "ingredients": [
+          {
+            "name": "penne pasta",
+            "amount": 400,
+            "unit": "g",
+            "raw": "400 g penne pasta",
+            "notes": null,
+            "optional": false,
+            "section": "For the pasta"
+          },
+          {
+            "name": "kosher salt",
+            "amount": 1.25,
+            "unit": "tsp",
+            "raw": "1¼ tsp kosher salt",
+            "notes": null,
+            "optional": false,
+            "section": "For the pasta"
+          },
+          {
+            "name": "unsalted butter",
+            "amount": 2,
+            "unit": "tbsp",
+            "raw": "2 tbsp (30 g) unsalted butter",
+            "notes": null,
+            "optional": false,
+            "section": "For the sauce"
+          },
+          {
+            "name": "garlic",
+            "amount": {
+              "min": 2,
+              "max": 3
+            },
+            "unit": "cloves",
+            "raw": "2–3 cloves garlic, minced",
+            "notes": null,
+            "optional": false,
+            "section": "For the sauce"
+          },
+          {
+            "name": "milk",
+            "amount": 1,
+            "unit": "cup",
+            "raw": "1 cup (240 ml) milk",
+            "notes": null,
+            "optional": false,
+            "section": "For the sauce"
+          },
+          {
+            "name": "heavy cream",
+            "amount": 0.5,
+            "unit": "cup",
+            "raw": "½ cup heavy cream",
+            "notes": null,
+            "optional": false,
+            "section": "For the sauce"
+          },
+          {
+            "name": "mozzarella",
+            "amount": 0.75,
+            "unit": "cup",
+            "raw": "¾ cup grated mozzarella",
+            "notes": null,
+            "optional": false,
+            "section": "For the sauce"
+          },
+          {
+            "name": "chili flakes",
+            "amount": 1,
+            "unit": "tsp",
+            "raw": "1 tsp chili flakes (optional)",
+            "notes": null,
+            "optional": true,
+            "section": "For the sauce"
+          }
+        ],
+        "steps": [
+          "Boil penne pasta with 1¼ tsp kosher salt until just al dente, then drain.",
+          "Melt butter in a saucepan over medium heat and sauté garlic for 1 minute.",
+          "Whisk in milk, heavy cream, mozzarella, and chili flakes until smooth.",
+          "Combine pasta and sauce in a baking dish and bake at 375°F for 15 minutes until bubbly."
+        ],
+        "servings": {
+          "min": 4,
+          "max": 6
+        }
+      },
+      "valid_json": true,
+      "error": null,
+      "latency_s": 39.28
+    }
+  ]
+}

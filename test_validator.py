@@ -6,7 +6,7 @@ import json
 import unittest
 from pathlib import Path
 
-from validate_labels import parse_amount, validate_data
+from validate_labels import _extract_unit_from_raw, parse_amount, validate_data
 
 
 class TestParseAmount(unittest.TestCase):
@@ -20,6 +20,12 @@ class TestParseAmount(unittest.TestCase):
         self.assertEqual(parse_amount("1 cup (240 ml)"), 1)
         self.assertEqual(parse_amount("1.5 lb / 750 g"), 1.5)
         self.assertEqual(parse_amount("About 6 tbsp"), 6)
+        self.assertEqual(parse_amount("1-1/2 cups"), 1.5)
+        self.assertEqual(parse_amount("1\u20442 cup"), 0.5)
+        self.assertEqual(parse_amount("1 (14 oz) can"), 1)
+        self.assertEqual(_extract_unit_from_raw("1 (14 oz) can"), "can")
+        self.assertIsNone(parse_amount("2 x 400g cans"))
+        self.assertIsNone(parse_amount("5–2"))
         self.assertIsNone(parse_amount("a pinch"))
         self.assertIsNone(parse_amount("to taste"))
         self.assertIsNone(parse_amount(None))
@@ -37,6 +43,17 @@ class TestValidatorMutations(unittest.TestCase):
 
     def test_valid_data_passes(self) -> None:
         self.assertEqual(validate_data(self._fresh_copy()), [])
+
+    def test_fails_on_secondary_bracketed_unit_for_non_can(self) -> None:
+        broken = self._fresh_copy()
+        r25 = next(tc for tc in broken["test_cases"] if tc["id"] == "recipe-25")
+        milk = next(ing for ing in r25["expected"]["ingredients"] if ing["name"] == "milk")
+        # raw is "1 cup (240 ml)"; switching to secondary 240 ml must fail.
+        milk["amount"] = 240
+        milk["unit"] = "ml"
+        errors = validate_data(broken)
+        self.assertTrue(any("!= parse_amount" in e for e in errors), errors)
+        self.assertTrue(any("unit 'ml' != unit in raw" in e for e in errors), errors)
 
     def test_fails_on_invalid_unit(self) -> None:
         broken = self._fresh_copy()

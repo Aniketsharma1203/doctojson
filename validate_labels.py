@@ -176,18 +176,25 @@ def parse_amount(raw: str | None) -> float | int | dict[str, float | int] | None
     if raw is None:
         return None
 
-    text = raw.strip()
+    text = raw.strip().replace("\u2044", "/")
     if not text:
         return None
 
     # Use primary measurement before parentheticals or slash alternatives (" / ").
-    primary = re.split(r"\(|\s/\s", text, maxsplit=1)[0].strip()
+    primary = re.sub(r"\([^)]*\)", " ", text).split(" / ", 1)[0].strip()
+
+    # Do not guess on multiplier expressions like "2 x 400g cans".
+    if re.match(r"^\s*\d+\s*[x×]\s*", primary, flags=re.IGNORECASE):
+        return None
 
     # Strip leading measurement qualifiers like "about".
     primary = re.sub(r"^(about|approx\.?)\s+", "", primary, flags=re.IGNORECASE)
 
     # Handle hyphenated size modifiers attached to a unit (e.g. "1 ½-inch knob" -> count 1).
     primary = re.sub(r"\s+[½¼¾⅓⅔⅛\d./]+-inch\b", "", primary, flags=re.IGNORECASE)
+
+    # Normalize hyphenated mixed numbers like "1-1/2" -> "1 1/2" before range matching.
+    primary = re.sub(r"\b(\d+)-(\d+/\d+)\b", r"\1 \2", primary)
 
     # Extract the leading numeric/range expression before unit/qualifying words.
     num_char = r"(?:[\d./½¼¾⅓⅔⅛]+)"
@@ -201,6 +208,8 @@ def parse_amount(raw: str | None) -> float | int | dict[str, float | int] | None
         lo = _parse_single_number(range_match.group(1))
         hi = _parse_single_number(range_match.group(2))
         if lo is not None and hi is not None:
+            if lo > hi:
+                return None
             return {"min": lo, "max": hi}
 
     single_match = re.match(rf"^\s*({mixed})", primary, flags=re.IGNORECASE)
@@ -228,7 +237,7 @@ def _extract_unit_from_raw(raw: str | None) -> str | None:
     if raw is None:
         return None
 
-    primary = re.split(r"\(|\s/\s", raw, maxsplit=1)[0].strip().lower()
+    primary = re.sub(r"\([^)]*\)", " ", raw).split(" / ", 1)[0].strip().lower()
 
     # Check multi-word regional units first.
     for multi in sorted(
@@ -393,9 +402,10 @@ def validate_data(data: dict[str, Any]) -> list[str]:
                     f"[{tid} ing #{idx} {name!r}] raw {raw!r} not found verbatim in input"
                 )
 
-            # 3. Check amount and unit against raw.
+            # 3. Check amount and unit against raw (only fall back to bracketed weight when primary unit is "can").
+            raw_unit = _extract_unit_from_raw(raw)
             paren_match = re.search(r"\(([^)]+)\)", raw) if isinstance(raw, str) else None
-            paren_text = paren_match.group(1) if paren_match else None
+            paren_text = paren_match.group(1) if (paren_match and raw_unit == "can") else None
 
             parsed_amt = parse_amount(raw)
             paren_amt = parse_amount(paren_text) if paren_text else None
@@ -406,7 +416,6 @@ def validate_data(data: dict[str, Any]) -> list[str]:
                     f"[{tid} ing #{idx} {name!r}] amount {amount!r} != parse_amount({raw!r}) ({parsed_amt!r})"
                 )
 
-            raw_unit = _extract_unit_from_raw(raw)
             paren_unit = _extract_unit_from_raw(paren_text) if paren_text else None
             if unit != raw_unit and not (paren_unit is not None and unit == paren_unit):
                 errors.append(
