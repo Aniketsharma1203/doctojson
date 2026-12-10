@@ -24,7 +24,9 @@ class BucketStats:
     optional_ok: int = 0
     missing_ings: int = 0
     extra_ings: int = 0
-    zero_for_null_errors: list[tuple[str, str, Any]] = field(default_factory=list)
+    consistency_violations: list[str] = field(default_factory=list)
+    zero_for_null_errors: list[tuple[str, str, Any, Any]] = field(default_factory=list)
+    severe_amount_errors: list[tuple[str, str, Any, Any]] = field(default_factory=list)
 
 
 def _norm_str(val: Any) -> str | None:
@@ -56,6 +58,41 @@ def _is_zero_number(val: Any) -> bool:
     return isinstance(val, (int, float)) and not isinstance(val, bool) and val == 0
 
 
+def _is_zero_amount(val: Any) -> bool:
+    """Return True for scalar 0 / 0.0 or a {min: 0, max: 0} range."""
+    if _is_zero_number(val):
+        return True
+    if isinstance(val, dict):
+        return _is_zero_number(val.get("min")) and _is_zero_number(val.get("max"))
+    return False
+
+
+def _numeric_rep(val: Any) -> float | None:
+    """Return a positive/numeric scalar representative (midpoint for ranges) or None."""
+    if isinstance(val, (int, float)) and not isinstance(val, bool):
+        return float(val)
+    if isinstance(val, dict):
+        lo = val.get("min")
+        hi = val.get("max")
+        if (
+            isinstance(lo, (int, float))
+            and not isinstance(lo, bool)
+            and isinstance(hi, (int, float))
+            and not isinstance(hi, bool)
+        ):
+            return (float(lo) + float(hi)) / 2.0
+    return None
+
+
+def _is_severe_amount_error(exp_amt: Any, pred_amt: Any, factor: float = 10.0) -> bool:
+    """Return True when both amounts are positive and differ by more than `factor`x."""
+    e_val = _numeric_rep(exp_amt)
+    p_val = _numeric_rep(pred_amt)
+    if e_val is None or p_val is None or e_val <= 0 or p_val <= 0:
+        return False
+    return (p_val / e_val) > factor or (e_val / p_val) > factor
+
+
 def _servings_equal(exp_srv: Any, pred_srv: Any) -> bool:
     if exp_srv is None or pred_srv is None:
         return exp_srv is None and pred_srv is None
@@ -76,16 +113,22 @@ def match_ingredients(
     pred_ings: list[dict[str, Any]],
     threshold: float = 0.55,
 ) -> tuple[list[tuple[dict[str, Any], dict[str, Any]]], list[dict[str, Any]], list[dict[str, Any]]]:
-    """Greedily match expected and predicted ingredients by name similarity using difflib."""
+    """Greedily match expected and predicted ingredients by difflib or word-subset overlap."""
     candidates: list[tuple[float, int, int]] = []
     for ei, e_ing in enumerate(exp_ings):
         e_name = _norm_str(e_ing.get("name")) or ""
+        e_words = set(e_name.split())
         for pi, p_ing in enumerate(pred_ings):
             p_name = _norm_str(p_ing.get("name")) or ""
+            p_words = set(p_name.split())
             if not e_name or not p_name:
                 continue
             ratio = difflib.SequenceMatcher(None, e_name, p_name).ratio()
-            if ratio >= threshold:
+            is_subset = bool(e_words and p_words and (e_words <= p_words or p_words <= e_words))
+            if is_subset:
+                score = max(ratio, 0.90)
+                candidates.append((score, ei, pi))
+            elif ratio >= threshold:
                 candidates.append((ratio, ei, pi))
 
     candidates.sort(key=lambda x: x[0], reverse=True)
@@ -104,33 +147,8 @@ def match_ingredients(
     return matched, missing, extra
 
 
-def _pct(num: int, den: int) -> str:
-    if den == 0:
-        return "n/a"
-    return f"{(num / den) * 100:5.1f}% ({num}/{den})"
-
-
-def _print_bucket(label: str, s: BucketStats) -> None:
-    print(f"=== {label} ({s.cases} cases) ===")
-    print(f"  valid_json : {_pct(s.valid_json, s.cases)}")
-    print(f"  is_recipe  : {_pct(s.is_recipe_ok, s.cases)}")
-    print(f"  name       : {_pct(s.name_ok, s.cases)}")
-    print(f"  servings   : {_pct(s.servings_ok, s.cases)}")
-    print(f"  ing_name   : {_pct(s.ing_name_exact, s.matched_ings)} (exact on matched)")
-    print(f"  amount     : {_pct(s.amount_ok, s.matched_ings)}")
-    print(f"  unit       : {_pct(s.unit_ok, s.matched_ings)}")
-    print(f"  optional   : {_pct(s.optional_ok, s.matched_ings)}")
-    print(f"  missing_ing: {s.missing_ings}")
-    print(f"  extra_ing  : {s.extra_ings}")
-    print(f"  amt_0_null : {len(s.zero_for_null_errors)}")
-
-
-def score_run(tests_path: Path, run_path: Path) -> None:
-    with tests_path.open("r", encoding="utf-8") as f:
-        tests_data = json.load(f)
-    with run_path.open("r", encoding="utf-8") as f:
-        run_data = json.load(f)
-
+def score_data(tests_data: dict[str, Any], run_data: dict[str, Any]) -> dict[str, BucketStats]:
+    """Compute BucketStats for overall, standard, and hard categories."""
     expected_by_id = {tc["id"]: tc for tc in tests_data["test_cases"]}
     buckets = {
         "overall": BucketStats(),
@@ -156,6 +174,10 @@ def score_run(tests_path: Path, run_path: Path) -> None:
             if pred.get("is_recipe") == exp.get("is_recipe"):
                 b.is_recipe_ok += 1
 
+            pred_ings = pred.get("ingredients") if isinstance(pred.get("ingredients"), list) else []
+            if pred.get("is_recipe") is False and len(pred_ings) > 0:
+                b.consistency_violations.append(tid)
+
             if _norm_str(pred.get("name")) == _norm_str(exp.get("name")):
                 b.name_ok += 1
 
@@ -163,7 +185,6 @@ def score_run(tests_path: Path, run_path: Path) -> None:
                 b.servings_ok += 1
 
             exp_ings = exp.get("ingredients") or []
-            pred_ings = pred.get("ingredients") if isinstance(pred.get("ingredients"), list) else []
             matched, missing, extra = match_ingredients(exp_ings, pred_ings)
 
             b.matched_ings += len(matched)
@@ -178,14 +199,55 @@ def score_run(tests_path: Path, run_path: Path) -> None:
                 pred_amt = p_ing.get("amount")
                 if _amounts_equal(exp_amt, pred_amt):
                     b.amount_ok += 1
-                elif exp_amt is None and _is_zero_number(pred_amt):
-                    b.zero_for_null_errors.append((tid, e_ing.get("name", ""), e_ing.get("raw")))
+                else:
+                    if exp_amt is None and _is_zero_amount(pred_amt):
+                        b.zero_for_null_errors.append(
+                            (tid, e_ing.get("name", ""), e_ing.get("raw"), pred_amt)
+                        )
+                    if _is_severe_amount_error(exp_amt, pred_amt):
+                        b.severe_amount_errors.append(
+                            (tid, e_ing.get("name", ""), exp_amt, pred_amt)
+                        )
 
                 if _norm_str(e_ing.get("unit")) == _norm_str(p_ing.get("unit")):
                     b.unit_ok += 1
 
                 if p_ing.get("optional") is e_ing.get("optional"):
                     b.optional_ok += 1
+
+    return buckets
+
+
+def _pct(num: int, den: int) -> str:
+    if den == 0:
+        return "n/a"
+    return f"{(num / den) * 100:5.1f}% ({num}/{den})"
+
+
+def _print_bucket(label: str, s: BucketStats) -> None:
+    print(f"=== {label} ({s.cases} cases) ===")
+    print(f"  valid_json            : {_pct(s.valid_json, s.cases)}")
+    print(f"  is_recipe             : {_pct(s.is_recipe_ok, s.cases)}")
+    print(f"  consistency_violations: {len(s.consistency_violations)}")
+    print(f"  name                  : {_pct(s.name_ok, s.cases)}")
+    print(f"  servings              : {_pct(s.servings_ok, s.cases)}")
+    print(f"  ing_name              : {_pct(s.ing_name_exact, s.matched_ings)} (exact on matched)")
+    print(f"  amount                : {_pct(s.amount_ok, s.matched_ings)}")
+    print(f"  unit                  : {_pct(s.unit_ok, s.matched_ings)}")
+    print(f"  optional              : {_pct(s.optional_ok, s.matched_ings)}")
+    print(f"  missing_ing           : {s.missing_ings}")
+    print(f"  extra_ing             : {s.extra_ings}")
+    print(f"  amt_0_null            : {len(s.zero_for_null_errors)}")
+    print(f"  amt_off_gt_10x        : {len(s.severe_amount_errors)}")
+
+
+def score_run(tests_path: Path, run_path: Path) -> dict[str, BucketStats]:
+    with tests_path.open("r", encoding="utf-8") as f:
+        tests_data = json.load(f)
+    with run_path.open("r", encoding="utf-8") as f:
+        run_data = json.load(f)
+
+    buckets = score_data(tests_data, run_data)
 
     print(f"Run: {run_path} (model={run_data.get('model')}, date={run_data.get('date')})\n")
     _print_bucket("OVERALL", buckets["overall"])
@@ -194,11 +256,23 @@ def score_run(tests_path: Path, run_path: Path) -> None:
     print()
     _print_bucket("HARD (tricky + hard)", buckets["hard"])
 
-    z_errs = buckets["overall"].zero_for_null_errors
-    if z_errs:
-        print("\nFlagged amount=0 where expected is null:")
-        for tid, ing_name, raw in z_errs:
-            print(f"  - [{tid}] {ing_name!r} (raw={raw!r})")
+    ov = buckets["overall"]
+    if ov.consistency_violations:
+        print("\nConsistency violations (is_recipe=false with non-empty ingredients):")
+        for tid in ov.consistency_violations:
+            print(f"  - [{tid}]")
+
+    if ov.zero_for_null_errors:
+        print("\nFlagged amount=0 (or {min:0, max:0}) where expected is null:")
+        for tid, ing_name, raw, pred_amt in ov.zero_for_null_errors:
+            print(f"  - [{tid}] {ing_name!r} (raw={raw!r}, pred={pred_amt!r})")
+
+    if ov.severe_amount_errors:
+        print("\nSevere amount errors (>10x off):")
+        for tid, ing_name, exp_amt, pred_amt in ov.severe_amount_errors:
+            print(f"  - [{tid}] {ing_name!r} (expected={exp_amt!r}, pred={pred_amt!r})")
+
+    return buckets
 
 
 def _latest_run() -> Path:
